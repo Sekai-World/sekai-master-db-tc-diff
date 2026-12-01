@@ -10273,6 +10273,35 @@
     "billingShopTabChildId": 302
   },
   {
+    "id": 30315,
+    "seq": 2018,
+    "billingShopItemType": "costume_3d",
+    "name": "Mystical Academy主題服裝",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_30250",
+    "resourceBoxId": 30912,
+    "startAt": 1796356800000,
+    "endAt": 1797566399000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 302
+  },
+  {
+    "id": 30316,
+    "seq": 301080,
+    "billingShopItemType": "costume_3d",
+    "name": "白雪主題服裝",
+    "billableLimitType": "count",
+    "billableLimitValue": 1,
+    "billableLimitResetIntervalType": "none",
+    "assetbundleName": "shop_30251",
+    "resourceBoxId": 30913,
+    "startAt": 1796961600000,
+    "purchaseOption": "exchange",
+    "billingShopTabChildId": 301
+  },
+  {
     "id": 50001,
     "seq": 300611,
     "billingShopItemType": "value_set",

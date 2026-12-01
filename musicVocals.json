@@ -33293,8 +33293,17 @@
     "seq": 101,
     "releaseConditionId": 5,
     "caption": "Inst.ver.",
-    "characters": [],
-    "assetbundleName": "vs_0798_00",
+    "characters": [
+      {
+        "id": 2223,
+        "musicId": 798,
+        "musicVocalId": 1355,
+        "characterType": "game_character",
+        "characterId": 21,
+        "seq": 7980
+      }
+    ],
+    "assetbundleName": "in_0798_01",
     "archiveDisplayType": "normal",
     "archivePublishedAt": 1796886000000
   },
@@ -33305,8 +33314,17 @@
     "seq": 101,
     "releaseConditionId": 5,
     "caption": "Inst.ver.",
-    "characters": [],
-    "assetbundleName": "vs_0799_00",
+    "characters": [
+      {
+        "id": 2224,
+        "musicId": 799,
+        "musicVocalId": 1356,
+        "characterType": "game_character",
+        "characterId": 21,
+        "seq": 7990
+      }
+    ],
+    "assetbundleName": "in_0799_01",
     "archiveDisplayType": "normal",
     "archivePublishedAt": 1796972400000
   },
@@ -33317,8 +33335,17 @@
     "seq": 101,
     "releaseConditionId": 5,
     "caption": "Inst.ver.",
-    "characters": [],
-    "assetbundleName": "vs_0800_00",
+    "characters": [
+      {
+        "id": 2225,
+        "musicId": 800,
+        "musicVocalId": 1357,
+        "characterType": "game_character",
+        "characterId": 21,
+        "seq": 8000
+      }
+    ],
+    "assetbundleName": "in_0800_01",
     "archiveDisplayType": "normal",
     "archivePublishedAt": 1797058800000
   },
@@ -47533,7 +47560,16 @@
     "seq": 101,
     "releaseConditionId": 5,
     "caption": "Inst.ver.",
-    "characters": [],
+    "characters": [
+      {
+        "id": 3739,
+        "musicId": 801,
+        "musicVocalId": 1845,
+        "characterType": "game_character",
+        "characterId": 21,
+        "seq": 8010
+      }
+    ],
     "assetbundleName": "in_0801_01",
     "archiveDisplayType": "normal",
     "archivePublishedAt": 1797145200000
