@@ -11217,6 +11217,20 @@
     "assetbundleName": null,
     "resourceBoxPurpose": "billing_shop_item_bonus",
     "name": null,
+    "id": 30214,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
+    "id": 30215,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "billing_shop_item_bonus",
+    "name": null,
     "id": 90001,
     "resourceBoxType": "expand"
   },
@@ -101467,7 +101481,7 @@
   {
     "assetbundleName": "limit_mission_00",
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "鏡音鈴&鏡音連紀念服裝",
     "id": 400114,
     "resourceBoxType": "costume_3d"
   },
@@ -101516,7 +101530,7 @@
   {
     "assetbundleName": "limit_mission_00",
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "Happy Anniversary Luka 2023",
     "id": 400121,
     "resourceBoxType": "costume_3d"
   },
@@ -101565,7 +101579,7 @@
   {
     "assetbundleName": "limit_mission_00",
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "Happy Anniversary KAITO 2023",
     "id": 400128,
     "resourceBoxType": "costume_3d"
   },
@@ -101614,14 +101628,14 @@
   {
     "assetbundleName": "limit_mission_00",
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "初音未來15周年演出服",
     "id": 400135,
     "resourceBoxType": "costume_3d"
   },
   {
     "assetbundleName": null,
     "resourceBoxPurpose": "event_mission_selectable_reward",
-    "name": null,
+    "name": "初音未來紀念日蛋糕頭套",
     "id": 400136,
     "resourceBoxType": "expand"
   },
@@ -101680,6 +101694,13 @@
     "name": null,
     "id": 400144,
     "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": "limit_mission_accessory_1003",
+    "resourceBoxPurpose": "event_mission_selectable_reward",
+    "name": "鏡音鈴&鏡音連紀念日蛋糕頭套",
+    "id": 400145,
+    "resourceBoxType": "list"
   },
   {
     "assetbundleName": null,
@@ -169361,6 +169382,13 @@
     "assetbundleName": null,
     "resourceBoxPurpose": "gift_detail",
     "name": null,
+    "id": 10092,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "gift_detail",
+    "name": null,
     "id": 9999999,
     "resourceBoxType": "expand"
   },
@@ -173240,6 +173268,13 @@
     "resourceBoxPurpose": "login_bonus",
     "name": "此為深秋嘉年華登入活動第7天的報酬",
     "id": 1252,
+    "resourceBoxType": "list"
+  },
+  {
+    "assetbundleName": "item_box_special",
+    "resourceBoxPurpose": "login_bonus",
+    "name": "此為一元復始登入活動的報酬。",
+    "id": 1253,
     "resourceBoxType": "list"
   },
   {
@@ -221524,7 +221559,7 @@
   {
     "assetbundleName": "limit_mission_03",
     "resourceBoxPurpose": "mission_reward",
-    "name": "Happy Anniversary Rin & Len 2022",
+    "name": "鏡音鈴&鏡音連纪念服装",
     "id": 100314,
     "resourceBoxType": "costume_3d"
   },
@@ -244604,6 +244639,13 @@
     "assetbundleName": null,
     "resourceBoxPurpose": "shop_item",
     "name": null,
+    "id": 10814,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "shop_item",
+    "name": null,
     "id": 10815,
     "resourceBoxType": "expand"
   },
@@ -245081,6 +245123,13 @@
     "resourceBoxPurpose": "shop_item",
     "name": null,
     "id": 10885,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "shop_item",
+    "name": null,
+    "id": 10886,
     "resourceBoxType": "expand"
   },
   {
@@ -249638,6 +249687,34 @@
     "resourceBoxPurpose": "shop_item",
     "name": null,
     "id": 110389,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "shop_item",
+    "name": null,
+    "id": 110390,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "shop_item",
+    "name": null,
+    "id": 110391,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "shop_item",
+    "name": null,
+    "id": 110392,
+    "resourceBoxType": "expand"
+  },
+  {
+    "assetbundleName": null,
+    "resourceBoxPurpose": "shop_item",
+    "name": null,
+    "id": 110393,
     "resourceBoxType": "expand"
   },
   {
