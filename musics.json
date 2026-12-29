@@ -803,7 +803,7 @@
     "infos": [
       {
         "title": "Melt",
-        "creator": "ryo  (supercell)",
+        "creator": "ryo (supercell)",
         "lyricist": "ryo",
         "composer": "ryo",
         "arranger": "ryo"
@@ -836,7 +836,7 @@
     "infos": [
       {
         "title": "World is Mine",
-        "creator": "ryo  (supercell)",
+        "creator": "ryo (supercell)",
         "lyricist": "ryo",
         "composer": "ryo",
         "arranger": "ryo"
@@ -2707,7 +2707,7 @@
     "fillerSec": 9.0,
     "infos": [
       {
-        "title": "千本桜",
+        "title": "千本櫻",
         "creator": "黒うさP",
         "lyricist": "黒うさ",
         "composer": "黒うさ",
@@ -2948,7 +2948,7 @@
     "infos": [
       {
         "title": "ODDS&ENDS",
-        "creator": "ryo  (supercell)",
+        "creator": "ryo (supercell)",
         "lyricist": "ryo",
         "composer": "ryo",
         "arranger": "ryo"
@@ -7051,7 +7051,7 @@
     "infos": [
       {
         "title": "Black★Rock Shooter",
-        "creator": "ryo  (supercell)",
+        "creator": "ryo (supercell)",
         "lyricist": "ryo",
         "composer": "ryo",
         "arranger": "ryo"
@@ -8617,7 +8617,7 @@
     "infos": [
       {
         "title": "Hello, Worker",
-        "creator": "KEI ",
+        "creator": "KEI",
         "lyricist": "ハヤシケイ",
         "composer": "ハヤシケイ",
         "arranger": "ハヤシケイ"
@@ -14068,6 +14068,9 @@
     "categories": [
       {
         "musicCategoryName": "mv"
+      },
+      {
+        "musicCategoryName": "mv_2d"
       }
     ],
     "title": "熱異常",
@@ -14953,7 +14956,7 @@
     "fillerSec": 8.996199607849121,
     "infos": [
       {
-        "title": "モザイクロール (Reloaded)",
+        "title": "Mozaik Role (Reloaded)",
         "creator": "DECO*27",
         "lyricist": "DECO*27",
         "composer": "DECO*27",
@@ -15795,7 +15798,7 @@
     "fillerSec": 9.071000099182129,
     "infos": [
       {
-        "title": "超最終鬼畜妹フランドール・Ｓ",
+        "title": "Final Savage Sister, Flandre S.",
         "creator": "ビートまりお×まろん",
         "lyricist": "-",
         "composer": "ZUN（上海アリス幻樂団）",
@@ -17402,7 +17405,7 @@
         "creator": "DECO*27",
         "lyricist": "DECO*27 (OTOIRO)",
         "composer": "DECO*27 (OTOIRO)",
-        "arranger": "tepe (OTOIRO) "
+        "arranger": "tepe (OTOIRO)"
       }
     ],
     "musicCollaborationId": 7,
@@ -18263,7 +18266,15 @@
     "publishedAt": 1770706800000,
     "releasedAt": 1739116800000,
     "fillerSec": 7.605000019073486,
-    "infos": [],
+    "infos": [
+      {
+        "title": "Anti You",
+        "creator": "Chinozo",
+        "lyricist": "Chinozo",
+        "composer": "Chinozo",
+        "arranger": "Chinozo"
+      }
+    ],
     "isNewlyWrittenMusic": true,
     "isFullLength": false
   },
@@ -19986,6 +19997,31 @@
     "isFullLength": false
   },
   {
+    "id": 641,
+    "seq": 1259701,
+    "releaseConditionId": 5,
+    "categories": [
+      {
+        "musicCategoryName": "mv"
+      }
+    ],
+    "title": "君が飛び降りるのならば",
+    "pronunciation": "きみがとびおりるのならば",
+    "creatorArtistId": 3,
+    "lyricist": "Sakurai",
+    "composer": "Omoi",
+    "arranger": "Omoi",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_641",
+    "publishedAt": 1799046000000,
+    "releasedAt": 1604592000000,
+    "fillerSec": 9.0,
+    "infos": [],
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
     "id": 642,
     "seq": 2261501,
     "releaseConditionId": 10,
@@ -20469,7 +20505,15 @@
     "publishedAt": 1798700400000,
     "releasedAt": 1373817600000,
     "fillerSec": 9.73169994354248,
-    "infos": [],
+    "infos": [
+      {
+        "title": "上弦之月",
+        "creator": "じょうげんのつき",
+        "lyricist": "黒うさＰ",
+        "composer": "黒うさ",
+        "arranger": "黒うさ"
+      }
+    ],
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
@@ -20684,7 +20728,15 @@
     "publishedAt": 1790924400000,
     "releasedAt": 1381075200000,
     "fillerSec": 9.46150016784668,
-    "infos": [],
+    "infos": [
+      {
+        "title": "少女A",
+        "creator": "椎名もた",
+        "lyricist": "椎名もた",
+        "composer": "椎名もた",
+        "arranger": "-"
+      }
+    ],
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
@@ -20808,7 +20860,15 @@
     "publishedAt": 1798354800000,
     "releasedAt": 1510243200000,
     "fillerSec": 7.593999862670898,
-    "infos": [],
+    "infos": [
+      {
+        "title": "隨便～隨便～隨便～",
+        "creator": "Neru & z’5",
+        "lyricist": "Neru & z’5",
+        "composer": "Neru & z’5",
+        "arranger": "Neru & z’5"
+      }
+    ],
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
@@ -21308,6 +21368,31 @@
     "isFullLength": false
   },
   {
+    "id": 690,
+    "seq": 1559501,
+    "releaseConditionId": 5,
+    "categories": [
+      {
+        "musicCategoryName": "image"
+      }
+    ],
+    "title": "惑星ループ",
+    "pronunciation": "わくせいるーぷ",
+    "creatorArtistId": 32,
+    "lyricist": "ナユタン星人",
+    "composer": "ナユタン星人",
+    "arranger": "ナユタン星人",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_690",
+    "publishedAt": 1798959600000,
+    "releasedAt": 1601395200000,
+    "fillerSec": 9.0,
+    "infos": [],
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
     "id": 691,
     "seq": 1158101,
     "releaseConditionId": 5,
@@ -21351,6 +21436,31 @@
     "selfDancerPosition": 0,
     "assetbundleName": "jacket_s_692",
     "publishedAt": 1797577200000,
+    "releasedAt": 1601395200000,
+    "fillerSec": 9.0,
+    "infos": [],
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
+    "id": 693,
+    "seq": 1362001,
+    "releaseConditionId": 5,
+    "categories": [
+      {
+        "musicCategoryName": "original"
+      }
+    ],
+    "title": "erase or zero",
+    "pronunciation": "いれーすおあぜろ",
+    "creatorArtistId": 315,
+    "lyricist": "HzEdge（クリスタルP）",
+    "composer": "HzEdge（クリスタルP）",
+    "arranger": "HzEdge（クリスタルP）",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_693",
+    "publishedAt": 1798873200000,
     "releasedAt": 1601395200000,
     "fillerSec": 9.0,
     "infos": [],
@@ -21449,6 +21559,31 @@
     "isFullLength": false
   },
   {
+    "id": 698,
+    "seq": 1659801,
+    "releaseConditionId": 5,
+    "categories": [
+      {
+        "musicCategoryName": "original"
+      }
+    ],
+    "title": "鎖の少女-Re Alive-",
+    "pronunciation": "くさりのしょうじょりあらいぶ",
+    "creatorArtistId": 187,
+    "lyricist": "のぼる↑",
+    "composer": "のぼる↑",
+    "arranger": "のぼる↑",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_698",
+    "publishedAt": 1799132400000,
+    "releasedAt": 1577030400000,
+    "fillerSec": 6.616700172424316,
+    "infos": [],
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
     "id": 699,
     "seq": 1162301,
     "releaseConditionId": 5,
@@ -21507,6 +21642,39 @@
     "isFullLength": false
   },
   {
+    "id": 704,
+    "seq": 1159601,
+    "releaseConditionId": 5,
+    "categories": [
+      {
+        "musicCategoryName": "original"
+      }
+    ],
+    "title": "黒塗り世界宛て書簡",
+    "pronunciation": "くろぬりせかいあてしょかん",
+    "creatorArtistId": 308,
+    "lyricist": "フロクロ",
+    "composer": "フロクロ",
+    "arranger": "フロクロ",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_704",
+    "publishedAt": 1799737200000,
+    "releasedAt": 1648742400000,
+    "fillerSec": 9.0,
+    "infos": [
+      {
+        "title": "黒塗り世界宛て書簡",
+        "creator": "フロクロ",
+        "lyricist": "フロクロ",
+        "composer": "フロクロ",
+        "arranger": "フロクロ"
+      }
+    ],
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
     "id": 716,
     "seq": 2460101,
     "releaseConditionId": 10,
@@ -21527,7 +21695,15 @@
     "publishedAt": 1800514800000,
     "releasedAt": 1768924800000,
     "fillerSec": 9.0,
-    "infos": [],
+    "infos": [
+      {
+        "title": "穿透的溫度",
+        "creator": "Prod by ササノマリイ",
+        "lyricist": "ササノマリイ",
+        "composer": "ササノマリイ",
+        "arranger": "ササノマリイ"
+      }
+    ],
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
@@ -21559,6 +21735,39 @@
         "lyricist": "いよわ",
         "composer": "いよわ",
         "arranger": "いよわ"
+      }
+    ],
+    "isNewlyWrittenMusic": false,
+    "isFullLength": false
+  },
+  {
+    "id": 720,
+    "seq": 1161101,
+    "releaseConditionId": 5,
+    "categories": [
+      {
+        "musicCategoryName": "image"
+      }
+    ],
+    "title": "アリア",
+    "pronunciation": "ありあ",
+    "creatorArtistId": 312,
+    "lyricist": "なちぴ",
+    "composer": "なちぴ",
+    "arranger": "なちぴ",
+    "dancerCount": 1,
+    "selfDancerPosition": 0,
+    "assetbundleName": "jacket_s_720",
+    "publishedAt": 1801292400000,
+    "releasedAt": 1764432000000,
+    "fillerSec": 8.864999771118164,
+    "infos": [
+      {
+        "title": "Eternal Aria",
+        "creator": "なちぴ",
+        "lyricist": "なちぴ",
+        "composer": "なちぴ",
+        "arranger": "なちぴ"
       }
     ],
     "isNewlyWrittenMusic": false,
@@ -21617,7 +21826,7 @@
     "assetbundleName": "jacket_s_739",
     "publishedAt": 1808914500000,
     "releasedAt": 1777305600000,
-    "fillerSec": 9.0,
+    "fillerSec": 8.039999961853027,
     "infos": [
       {
         "title": "世界的前行方式",
@@ -21651,15 +21860,7 @@
     "publishedAt": 1782025200000,
     "releasedAt": 1516204800000,
     "fillerSec": 9.0,
-    "infos": [
-      {
-        "title": "CHAOS",
-        "creator": "Æsir",
-        "lyricist": "-",
-        "composer": "Æsir",
-        "arranger": "KIVΛ"
-      }
-    ],
+    "infos": [],
     "musicCollaborationId": 14,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
@@ -21685,15 +21886,7 @@
     "publishedAt": 1782284400000,
     "releasedAt": 1432656000000,
     "fillerSec": 9.0,
-    "infos": [
-      {
-        "title": "ANiMA",
-        "creator": "xi",
-        "lyricist": "-",
-        "composer": "xi",
-        "arranger": "xi"
-      }
-    ],
+    "infos": [],
     "musicCollaborationId": 14,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
@@ -21719,15 +21912,7 @@
     "publishedAt": 1782370800000,
     "releasedAt": 1376409600000,
     "fillerSec": 9.0,
-    "infos": [
-      {
-        "title": "Masquerade",
-        "creator": "M2U",
-        "lyricist": "-",
-        "composer": "M2U",
-        "arranger": "M2U"
-      }
-    ],
+    "infos": [],
     "musicCollaborationId": 14,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
@@ -21753,15 +21938,7 @@
     "publishedAt": 1781938800000,
     "releasedAt": 1390752000000,
     "fillerSec": 9.0,
-    "infos": [
-      {
-        "title": "SAIRAI",
-        "creator": "Shinichi Kobayashi",
-        "lyricist": "-",
-        "composer": "Shinichi Kobayashi",
-        "arranger": "Yoshikatsu Fukuhara"
-      }
-    ],
+    "infos": [],
     "musicCollaborationId": 14,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
@@ -21787,15 +21964,7 @@
     "publishedAt": 1782111600000,
     "releasedAt": 1384272000000,
     "fillerSec": 9.0,
-    "infos": [
-      {
-        "title": "Saika",
-        "creator": "RABPIT",
-        "lyricist": "-",
-        "composer": "RABPIT",
-        "arranger": "RABPIT"
-      }
-    ],
+    "infos": [],
     "musicCollaborationId": 14,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
@@ -21821,22 +21990,14 @@
     "publishedAt": 1782198000000,
     "releasedAt": 1547222400000,
     "fillerSec": 9.0,
-    "infos": [
-      {
-        "title": "99 Glooms",
-        "creator": "Sta",
-        "lyricist": "-",
-        "composer": "Sta",
-        "arranger": "Sta"
-      }
-    ],
+    "infos": [],
     "musicCollaborationId": 14,
     "isNewlyWrittenMusic": false,
     "isFullLength": false
   },
   {
     "id": 798,
-    "seq": 99999149,
+    "seq": 99999143,
     "releaseConditionId": 5,
     "categories": [
       {
@@ -21861,7 +22022,7 @@
   },
   {
     "id": 799,
-    "seq": 99999150,
+    "seq": 99999144,
     "releaseConditionId": 5,
     "categories": [
       {
@@ -21886,7 +22047,7 @@
   },
   {
     "id": 800,
-    "seq": 99999151,
+    "seq": 99999145,
     "releaseConditionId": 5,
     "categories": [
       {

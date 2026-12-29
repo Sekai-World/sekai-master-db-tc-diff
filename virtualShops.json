@@ -6623,7 +6623,7 @@
   },
   {
     "id": 316,
-    "name": "2027甘酒ショップ",
+    "name": "2027甘酒商店",
     "virtualShopItems": [
       {
         "id": 514,
@@ -6633,8 +6633,8 @@
         "resourceBoxId": 147,
         "costVirtualCoin": 0,
         "costJewel": 0,
-        "startAt": 1767164400000,
-        "endAt": 1768114799000,
+        "startAt": 1798700400000,
+        "endAt": 1799650799000,
         "limitValue": 1
       }
     ],
@@ -6727,6 +6727,23 @@
       }
     ],
     "virtualShopType": "other",
+    "virtualShopDisplayType": "out_of_scope"
+  },
+  {
+    "id": 335,
+    "name": "カウントダウン\/ニューイヤーライブ",
+    "virtualShopItems": [
+      {
+        "id": 550,
+        "virtualShopId": 335,
+        "virtualShopItemType": "coordinate",
+        "seq": 99814,
+        "resourceBoxId": 442,
+        "costPaidJewel": 1000,
+        "startAt": 1798700400000
+      }
+    ],
+    "virtualShopType": "special_live",
     "virtualShopDisplayType": "out_of_scope"
   },
   {
