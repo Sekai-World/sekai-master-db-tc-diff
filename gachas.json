@@ -36596,964 +36596,6 @@
     }
   },
   {
-    "id": 873,
-    "gachaType": "ceil",
-    "name": "[鏡音鈴]HAPPY ANNIVERSARY 2026招募",
-    "seq": 600,
-    "assetbundleName": "ab_gacha_873",
-    "startAt": 1797955200000,
-    "endAt": 1798559999000,
-    "isShowPeriod": true,
-    "gachaCeilItemId": 495,
-    "wishSelectCount": 0,
-    "wishFixedSelectCount": 0,
-    "wishLimitedSelectCount": 0,
-    "isSelectCharacter": false,
-    "gachaCardRarityRates": [
-      {
-        "cardRarityType": "rarity_2",
-        "lotteryType": "normal",
-        "rate": 88.5
-      },
-      {
-        "cardRarityType": "rarity_3",
-        "lotteryType": "normal",
-        "rate": 8.5
-      },
-      {
-        "cardRarityType": "rarity_birthday",
-        "lotteryType": "normal",
-        "rate": 3.0
-      }
-    ],
-    "gachaDetails": [
-      {
-        "id": 224187,
-        "gachaId": 873,
-        "cardId": 90,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224188,
-        "gachaId": 873,
-        "cardId": 91,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224189,
-        "gachaId": 873,
-        "cardId": 178,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224190,
-        "gachaId": 873,
-        "cardId": 235,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224191,
-        "gachaId": 873,
-        "cardId": 253,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224192,
-        "gachaId": 873,
-        "cardId": 305,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224193,
-        "gachaId": 873,
-        "cardId": 371,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224194,
-        "gachaId": 873,
-        "cardId": 409,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224195,
-        "gachaId": 873,
-        "cardId": 496,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224196,
-        "gachaId": 873,
-        "cardId": 532,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224197,
-        "gachaId": 873,
-        "cardId": 657,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224198,
-        "gachaId": 873,
-        "cardId": 745,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224199,
-        "gachaId": 873,
-        "cardId": 756,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224200,
-        "gachaId": 873,
-        "cardId": 837,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224201,
-        "gachaId": 873,
-        "cardId": 925,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224202,
-        "gachaId": 873,
-        "cardId": 971,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224203,
-        "gachaId": 873,
-        "cardId": 1142,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224204,
-        "gachaId": 873,
-        "cardId": 1150,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224205,
-        "gachaId": 873,
-        "cardId": 1305,
-        "weight": 1,
-        "isWish": false
-      }
-    ],
-    "gachaBehaviors": [
-      {
-        "id": 3558,
-        "gachaId": 873,
-        "gachaBehaviorType": "normal",
-        "costResourceType": "gacha_ticket",
-        "costResourceId": 1,
-        "costResourceQuantity": 1,
-        "spinCount": 1,
-        "groupId": 1,
-        "priority": 1,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3559,
-        "gachaId": 873,
-        "gachaBehaviorType": "normal",
-        "costResourceType": "jewel",
-        "costResourceQuantity": 300,
-        "spinCount": 1,
-        "groupId": 1,
-        "priority": 2,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3560,
-        "gachaId": 873,
-        "gachaBehaviorType": "over_rarity_3_once",
-        "costResourceType": "gacha_ticket",
-        "costResourceId": 1,
-        "costResourceQuantity": 10,
-        "spinCount": 10,
-        "groupId": 2,
-        "priority": 1,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3561,
-        "gachaId": 873,
-        "gachaBehaviorType": "over_rarity_3_once",
-        "costResourceType": "jewel",
-        "costResourceQuantity": 3000,
-        "spinCount": 10,
-        "groupId": 2,
-        "priority": 2,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      }
-    ],
-    "gachaPickups": [
-      {
-        "gachaId": 873,
-        "cardId": 1305
-      }
-    ],
-    "gachaInformation": {
-      "gachaId": 873,
-      "summary": "「[鏡音鈴]HAPPY ANNIVERSARY 2026招募」登場！\n\n「[鏡音鈴]HAPPY ANNIVERSARY 2026招募」會出現紀念日限定的新成員「鏡音鈴」。\n只會出現新登場的[紀念日]，以及[★3]、[★2]的「鏡音鈴」。\n\n此外，在「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」交換所中，可交換能在[鏡音鈴]紀念日活動中使用的素材「慶典露水（橙色）」。\n\n【新成員】\n・紀念日限定\n紀念日／[Happy Anniversary!!2026] 鏡音鈴\n\n※本招募不會出現已登場過的紀念日限定成員。\n※紀念日限定成員不會附帶演出服裝。\n※紀念日限定成員的稀有度為專屬的[紀念日]。\n※紀念日限定成員的專精特訓、技能升級所需經驗值與其餘稀有度不同。\n※紀念日限定成員無法進行特訓。\n※休息室中的紀念日限定成員可交換「心願碎片×300」。\n※紀念日限定成員今後仍有可能再次登場。\n\n■關於招募貼紙\n從「[鏡音鈴]HAPPY ANNIVERSARY 2026招募」、「[鏡音鈴]HAPPY ANNIVERSARY Memories招募」中獲得1位成員，即可獲得1張「[鏡音鈴]HAPPY ANNIVERSARY 招募貼紙」。\n可使用100張「[鏡音鈴]HAPPY ANNIVERSARY 招募貼紙」，交換「[鏡音鈴]HAPPY ANNIVERSARY 招募貼紙」交換所內的成員。\n可使用1張「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」，交換「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」交換所內的「慶典露水（橙色）」150個，最多可交換200次。\n可使用1張「[鏡音鈴]HAPPY BIRTHDAY 招募貼紙」，交換「[鏡音鈴]HAPPY BIRTHDAY 招募貼紙」招募貼紙交換所內的5個「心願碎片」。\n此外，在交換「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」交換所內的成員時，每交換1名成員，最多僅能使用5張「限定招募貼紙交換券」。\n※「慶典露水（橙色）」的交換期限到2026\/12\/29 23:59。\n\n■關於「慶典露水（橙色）」\n「慶典露水（橙色）」是可以在2026年的[鏡音鈴]紀念日活動中使用的素材。\n收集一定數量的「慶典露水（橙色）」，將其澆到出現在我的「世界」的限定區域「慶典的庭園」，就能獲得「鏡音鈴的慶典之花」，將慶典之花當作素材，便能製作可擺設於我的「世界」的[鏡音鈴]紀念日活動限定的家具。\n※「慶典露水（橙色）」只能在2026年的[鏡音鈴]紀念日活動期間使用。\n※「慶典露水（橙色）」不能用於明年後預定舉辦的[鏡音鈴]紀念日活動。\n※「慶典露水（橙色）」不能用於其他角色的生日、紀念日活動。",
-      "description": "・本招募只會出現新登場的[紀念日]，以及[★3]、[★2]的「鏡音鈴」。\n・本招募不會出現已登場過的紀念日限定成員。\n・本招募不會出現★4成員。\n・可以消耗付費水晶使用的「1日1次付費招募」不適用於本招募。\n・「七彩通行證～PRECIOUS～」的特典「1日1次免費招募」不適用於本招募。\n・招募附贈點數不適用於本招募。\n・可以消耗免費水晶的招募也可以使用招募票券。\n・招募票券將代替免費水晶優先消耗。\n・優先消耗免費水晶。\n・出現的成員均為特訓前的狀態。\n・招募時可能會出現相同成員。\n・重複獲得的成員將自動送至休息室。\n・每1次招募都是依據成員出現機率獨立抽取。例如成員的出現機率為1%，並不代表抽100次該成員就一定會出現1次。\n・使用[10連招募]時，若沒有招募到任何一名★3以上的成員，則最後一次招募會改從必中出現機率表中重新抽取。\n・可以從出現機率分頁中確認成員的出現機率。\n・可以從招募頁面的成員詳情中確認新成員的數值與技能。\n・在進行招募後強制關閉遊戲，或因中斷網路連線而未正常顯示招募結果畫面，仍會正常取得成員。請至成員清單或休息室確認。\n・2026年的[鏡音鈴]紀念日活動結束後，將無法使用「慶典露水（橙色）」。\n・可以到出現在我的「世界」的限定區域「慶典的庭園」中確認持有的「慶典露水（橙色）」。\n・「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」交換期限至2027\/1\/28 14:59為止。超過交換期限後，每1張招募貼紙會轉換為5個「心願碎片」。\n・本招募中登場的紀念日限定新成員，在本招募結束後將不會出現，但未來仍有可能再次登場。出現機率可能會與本次招募不同。\n・活動時間若有變更，恕不另行通知。"
-    }
-  },
-  {
-    "id": 874,
-    "gachaType": "ceil",
-    "name": "[鏡音鈴]HAPPY ANNIVERSARY Memories招募",
-    "seq": 610,
-    "assetbundleName": "ab_gacha_874",
-    "startAt": 1797955200000,
-    "endAt": 1798559999000,
-    "isShowPeriod": true,
-    "gachaCeilItemId": 495,
-    "wishSelectCount": 0,
-    "wishFixedSelectCount": 0,
-    "wishLimitedSelectCount": 0,
-    "isSelectCharacter": false,
-    "gachaCardRarityRates": [
-      {
-        "cardRarityType": "rarity_2",
-        "lotteryType": "normal",
-        "rate": 88.5
-      },
-      {
-        "cardRarityType": "rarity_3",
-        "lotteryType": "normal",
-        "rate": 8.5
-      },
-      {
-        "cardRarityType": "rarity_birthday",
-        "lotteryType": "normal",
-        "rate": 3.0
-      }
-    ],
-    "gachaDetails": [
-      {
-        "id": 224206,
-        "gachaId": 874,
-        "cardId": 90,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224207,
-        "gachaId": 874,
-        "cardId": 91,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224208,
-        "gachaId": 874,
-        "cardId": 178,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224209,
-        "gachaId": 874,
-        "cardId": 235,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224210,
-        "gachaId": 874,
-        "cardId": 253,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224211,
-        "gachaId": 874,
-        "cardId": 305,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224212,
-        "gachaId": 874,
-        "cardId": 346,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224213,
-        "gachaId": 874,
-        "cardId": 371,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224214,
-        "gachaId": 874,
-        "cardId": 409,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224215,
-        "gachaId": 874,
-        "cardId": 496,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224216,
-        "gachaId": 874,
-        "cardId": 532,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224217,
-        "gachaId": 874,
-        "cardId": 561,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224218,
-        "gachaId": 874,
-        "cardId": 657,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224219,
-        "gachaId": 874,
-        "cardId": 745,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224220,
-        "gachaId": 874,
-        "cardId": 756,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224221,
-        "gachaId": 874,
-        "cardId": 837,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224222,
-        "gachaId": 874,
-        "cardId": 838,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224223,
-        "gachaId": 874,
-        "cardId": 925,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224224,
-        "gachaId": 874,
-        "cardId": 971,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224225,
-        "gachaId": 874,
-        "cardId": 1055,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224226,
-        "gachaId": 874,
-        "cardId": 1142,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224227,
-        "gachaId": 874,
-        "cardId": 1150,
-        "weight": 1,
-        "isWish": false
-      }
-    ],
-    "gachaBehaviors": [
-      {
-        "id": 3562,
-        "gachaId": 874,
-        "gachaBehaviorType": "normal",
-        "costResourceType": "gacha_ticket",
-        "costResourceId": 1,
-        "costResourceQuantity": 1,
-        "spinCount": 1,
-        "groupId": 1,
-        "priority": 1,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3563,
-        "gachaId": 874,
-        "gachaBehaviorType": "normal",
-        "costResourceType": "jewel",
-        "costResourceQuantity": 300,
-        "spinCount": 1,
-        "groupId": 1,
-        "priority": 2,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3564,
-        "gachaId": 874,
-        "gachaBehaviorType": "over_rarity_3_once",
-        "costResourceType": "gacha_ticket",
-        "costResourceId": 1,
-        "costResourceQuantity": 10,
-        "spinCount": 10,
-        "groupId": 2,
-        "priority": 1,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3565,
-        "gachaId": 874,
-        "gachaBehaviorType": "over_rarity_3_once",
-        "costResourceType": "jewel",
-        "costResourceQuantity": 3000,
-        "spinCount": 10,
-        "groupId": 2,
-        "priority": 2,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      }
-    ],
-    "gachaPickups": [
-      {
-        "gachaId": 874,
-        "cardId": 1055
-      },
-      {
-        "gachaId": 874,
-        "cardId": 838
-      },
-      {
-        "gachaId": 874,
-        "cardId": 561
-      },
-      {
-        "gachaId": 874,
-        "cardId": 346
-      }
-    ],
-    "gachaInformation": {
-      "gachaId": 874,
-      "summary": "「[鏡音鈴]HAPPY ANNIVERSARY Memories招募」登場！\n\n這個招募將再次出現紀念日限定成員。\n只會出現過去登場過的[生日]，以及[★3]、[★2]的「鏡音鈴」。\n\n此外，在「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」交換所中，可交換能在[鏡音鈴]紀念日活動中使用的素材「慶典露水（橙色）」。\n\n【再次登場成員】\n・紀念日限定\n紀念日／[Happy Anniversary!! 2025] 鏡音鈴\n紀念日／[Happy Anniversary!! 2024] 鏡音鈴\n紀念日／[Happy Anniversary!! 2023]鏡音鈴\n紀念日／[Happy Anniversary!!] 鏡音鈴\n\n※本招募中出現的紀念日限定成員，僅會出現過去登場過的紀念日限定成員。\n※紀念日限定成員不會附帶演出服裝。\n※紀念日限定成員的稀有度為專屬的[紀念日]。\n※紀念日限定成員的專精特訓、技能升級所需經驗值與其餘稀有度不同。\n※紀念日限定成員無法進行特訓。\n※休息室中的紀念日限定成員可交換「心願碎片×300」。\n※紀念日限定成員今後仍有可能再次登場。\n\n■關於招募貼紙\n從「[鏡音鈴]HAPPY ANNIVERSARY 2026招募」、「[鏡音鈴]HAPPY ANNIVERSARY Memories招募」中獲得1位成員，即可獲得1張「[鏡音鈴]HAPPY ANNIVERSARY 招募貼紙」。\n可使用100張「[鏡音鈴]HAPPY ANNIVERSARY 招募貼紙」，交換「[鏡音鈴]HAPPY ANNIVERSARY 招募貼紙」交換所內的成員。\n可使用1張「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」，交換「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」交換所內的「慶典露水（橙色）」150個，最多可交換200次。\n可使用1張「[鏡音鈴]HAPPY BIRTHDAY 招募貼紙」，交換「[鏡音鈴]HAPPY BIRTHDAY 招募貼紙」招募貼紙交換所內的5個「心願碎片」。\n此外，在交換「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」交換所內的成員時，每交換1名成員，最多僅能使用5張「限定招募貼紙交換券」。\n※「慶典露水（橙色）」的交換期限到2026\/12\/29 23:59。\n\n■關於「慶典露水（橙色）」\n「慶典露水（橙色）」是可以在2026年的[鏡音鈴]紀念日活動中使用的素材。\n收集一定數量的「慶典露水（橙色）」，將其澆到出現在我的「世界」的限定區域「慶典的庭園」，就能獲得「鏡音鈴的慶典之花」，將慶典之花當作素材，便能製作可擺設於我的「世界」的[鏡音鈴]紀念日活動限定的家具。\n※「慶典露水（橙色）」只能在2026年的[鏡音鈴]紀念日活動期間使用。\n※「慶典露水（橙色）」不能用於明年後預定舉辦的[鏡音鈴]紀念日活動。\n※「慶典露水（橙色）」不能用於其他角色的生日、紀念日活動。",
-      "description": "・本招募只會出現過去登場過的[紀念日]，以及[★3]、[★2]的「鏡音鈴」。\n・本招募不會出現新登場的紀念日限定成員。\n・本招募不會出現★4成員。\n・可以消耗付費水晶使用的「1日1次付費招募」不適用於本招募。\n・「七彩通行證～PRECIOUS～」的特典「1日1次免費招募」不適用於本招募。\n・招募附贈點數不適用於本招募。\n・可以消耗免費水晶的招募也可以使用招募票券。\n・招募票券將代替免費水晶優先消耗。\n・優先消耗免費水晶。\n・出現的成員均為特訓前的狀態。\n・招募時可能會出現相同成員。\n・重複獲得的成員將自動送至休息室。\n・每1次招募都是依據成員出現機率獨立抽取。例如成員的出現機率為1%，並不代表抽100次該成員就一定會出現1次。\n・使用[10連招募]時，若沒有招募到任何一名★3以上的成員，則最後一次招募會改從必中出現機率表中重新抽取。\n・可以從出現機率分頁中確認成員的出現機率。\n・可以從招募頁面的成員詳情中確認再次登場成員的數值與技能。\n・在進行招募後強制關閉遊戲，或因中斷網路連線而未正常顯示招募結果畫面，仍會正常取得成員。請至成員清單或休息室確認。\n・2026年的[鏡音鈴]紀念日活動結束後，將無法使用「慶典露水（橙色）」。\n・可以到出現在我的「世界」的限定區域「慶典的庭園」中確認持有的「慶典露水（橙色）」。\n・「[鏡音鈴]HAPPY ANNIVERSARY招募貼紙」交換期限至2027\/1\/28 14:59為止。超過交換期限後，每1張招募貼紙會轉換為5個「心願碎片」。\n・本招募中再次登場的過去的紀念日限定成員，在本招募結束後將不會出現，但未來仍有可能再次登場。出現機率可能會與本次招募不同。\n・活動時間若有變更，恕不另行通知。"
-    }
-  },
-  {
-    "id": 875,
-    "gachaType": "ceil",
-    "name": "[鏡音連]HAPPY ANNIVERSARY 2026招募",
-    "seq": 600,
-    "assetbundleName": "ab_gacha_875",
-    "startAt": 1797955200000,
-    "endAt": 1798559999000,
-    "isShowPeriod": true,
-    "gachaCeilItemId": 496,
-    "wishSelectCount": 0,
-    "wishFixedSelectCount": 0,
-    "wishLimitedSelectCount": 0,
-    "isSelectCharacter": false,
-    "gachaCardRarityRates": [
-      {
-        "cardRarityType": "rarity_2",
-        "lotteryType": "normal",
-        "rate": 88.5
-      },
-      {
-        "cardRarityType": "rarity_3",
-        "lotteryType": "normal",
-        "rate": 8.5
-      },
-      {
-        "cardRarityType": "rarity_birthday",
-        "lotteryType": "normal",
-        "rate": 3.0
-      }
-    ],
-    "gachaDetails": [
-      {
-        "id": 224228,
-        "gachaId": 875,
-        "cardId": 94,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224229,
-        "gachaId": 875,
-        "cardId": 95,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224230,
-        "gachaId": 875,
-        "cardId": 169,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224231,
-        "gachaId": 875,
-        "cardId": 183,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224232,
-        "gachaId": 875,
-        "cardId": 299,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224233,
-        "gachaId": 875,
-        "cardId": 317,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224234,
-        "gachaId": 875,
-        "cardId": 389,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224235,
-        "gachaId": 875,
-        "cardId": 502,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224236,
-        "gachaId": 875,
-        "cardId": 544,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224237,
-        "gachaId": 875,
-        "cardId": 587,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224238,
-        "gachaId": 875,
-        "cardId": 639,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224239,
-        "gachaId": 875,
-        "cardId": 746,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224240,
-        "gachaId": 875,
-        "cardId": 757,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224241,
-        "gachaId": 875,
-        "cardId": 782,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224242,
-        "gachaId": 875,
-        "cardId": 852,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224243,
-        "gachaId": 875,
-        "cardId": 942,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224244,
-        "gachaId": 875,
-        "cardId": 1306,
-        "weight": 1,
-        "isWish": false
-      }
-    ],
-    "gachaBehaviors": [
-      {
-        "id": 3566,
-        "gachaId": 875,
-        "gachaBehaviorType": "normal",
-        "costResourceType": "gacha_ticket",
-        "costResourceId": 1,
-        "costResourceQuantity": 1,
-        "spinCount": 1,
-        "groupId": 1,
-        "priority": 1,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3567,
-        "gachaId": 875,
-        "gachaBehaviorType": "normal",
-        "costResourceType": "jewel",
-        "costResourceQuantity": 300,
-        "spinCount": 1,
-        "groupId": 1,
-        "priority": 2,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3568,
-        "gachaId": 875,
-        "gachaBehaviorType": "over_rarity_3_once",
-        "costResourceType": "gacha_ticket",
-        "costResourceId": 1,
-        "costResourceQuantity": 10,
-        "spinCount": 10,
-        "groupId": 2,
-        "priority": 1,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3569,
-        "gachaId": 875,
-        "gachaBehaviorType": "over_rarity_3_once",
-        "costResourceType": "jewel",
-        "costResourceQuantity": 3000,
-        "spinCount": 10,
-        "groupId": 2,
-        "priority": 2,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      }
-    ],
-    "gachaPickups": [
-      {
-        "gachaId": 875,
-        "cardId": 1306
-      }
-    ],
-    "gachaInformation": {
-      "gachaId": 875,
-      "summary": "「[鏡音連]HAPPY ANNIVERSARY 2026招募」登場！\n\n「[鏡音連]HAPPY ANNIVERSARY 2026招募」會出現紀念日限定的新成員「鏡音連」。\n只會出現新登場的[紀念日]，以及[★3]、[★2]的「鏡音連」。\n\n此外，在「[鏡音連]HAPPY ANNIVERSARY招募貼紙」交換所中，可交換能在[鏡音連]紀念日活動中使用的素材「慶典露水（黃色）」。\n\n【新成員】\n・紀念日限定\n紀念日／[Happy Anniversary!! 2026]鏡音連\n\n※本招募不會出現已登場過的紀念日限定成員。\n※紀念日限定成員不會附帶演出服裝。\n※紀念日限定成員的稀有度為專屬的[紀念日]。\n※紀念日限定成員的專精特訓、技能升級所需經驗值與其餘稀有度不同。\n※紀念日限定成員無法進行特訓。\n※休息室中的紀念日限定成員可交換「心願碎片×300」。\n※紀念日限定成員今後仍有可能再次登場。\n\n■關於招募貼紙\n從「[鏡音連]HAPPY ANNIVERSARY 2026招募」、「[鏡音連]HAPPY ANNIVERSARY Memories招募」中獲得1位成員，即可獲得1張「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」。\n可使用100張「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」，交換「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」交換所內的成員。\n可使用1張「[鏡音連]HAPPY ANNIVERSARY招募貼紙」，交換「[鏡音連]HAPPY ANNIVERSARY招募貼紙」交換所內的「慶典露水（黃色）」150個，最多可交換200次。\n可使用1張「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」，交換「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」交換所內的5個「心願碎片」。\n此外，在交換「[鏡音連]HAPPY ANNIVERSARY招募貼紙」交換所內的成員時，每交換1名成員，最多僅能使用5張「限定招募貼紙交換券」。\n※「慶典露水（黃色）」的交換期限到2026\/12\/29 23:59。\n\n■關於「慶典露水（黃色）」\n「慶典露水（黃色）」是可以在2026年的[鏡音連]紀念日活動中使用的素材。\n收集一定數量的「慶典露水（黃色）」，將其澆到出現在我的「世界」的限定區域「慶典的庭園」，就能獲得「鏡音連的慶典之花」，將慶典之花當作素材，便能製作可擺設於我的「世界」的[鏡音連]紀念日活動限定的家具。\n※「慶典露水（黃色）」只能在2026年的[鏡音連]紀念日活動期間使用。\n※「慶典露水（黃色）」不能用於明年後預定舉辦的[鏡音連]紀念日活動。\n※「慶典露水（黃色）」不能用於其他角色的生日、紀念日活動。",
-      "description": "・本招募只會出現新登場的[紀念日]，以及[★3]、[★2]的「鏡音連」。\n・本招募不會出現已登場過的紀念日限定成員。\n・本招募不會出現★4成員。\n・可以消耗付費水晶使用的「1日1次付費招募」不適用於本招募。\n・「七彩通行證～PRECIOUS～」的特典「1日1次免費招募」不適用於本招募。\n・招募附贈點數不適用於本招募。\n・可以消耗免費水晶的招募也可以使用招募票券。\n・招募票券將代替免費水晶優先消耗。\n・優先消耗免費水晶。\n・出現的成員均為特訓前的狀態。\n・招募時可能會出現相同成員。\n・重複獲得的成員將自動送至休息室。\n・每1次招募都是依據成員出現機率獨立抽取。例如成員的出現機率為1%，並不代表抽100次該成員就一定會出現1次。\n・使用[10連招募]時，若沒有招募到任何一名★3以上的成員，則最後一次招募會改從必中出現機率表中重新抽取。\n・可以從出現機率分頁中確認成員的出現機率。\n・可以從招募頁面的成員詳情中確認新成員的數值與技能。\n・在進行招募後強制關閉遊戲，或因中斷網路連線而未正常顯示招募結果畫面，仍會正常取得成員。請至成員清單或休息室確認。\n・2026年的[鏡音連]紀念日活動結束後，將無法使用「慶典露水（黃色）」。\n・可以到出現在我的「世界」的限定區域「慶典的庭園」中確認持有的「慶典露水（黃色）」。\n・「[鏡音連]HAPPY ANNIVERSARY招募貼紙」交換期限至2027\/1\/28 14:59為止。超過交換期限後，每1張招募貼紙會轉換為5個「心願碎片」。\n・本招募中登場的紀念日限定新成員，在本招募結束後將不會出現，但未來仍有可能再次登場。出現機率可能會與本次招募不同。\n・活動時間若有變更，恕不另行通知。"
-    }
-  },
-  {
-    "id": 876,
-    "gachaType": "ceil",
-    "name": "[鏡音連]HAPPY ANNIVERSARY Memories招募",
-    "seq": 610,
-    "assetbundleName": "ab_gacha_876",
-    "startAt": 1797955200000,
-    "endAt": 1798559999000,
-    "isShowPeriod": true,
-    "gachaCeilItemId": 496,
-    "wishSelectCount": 0,
-    "wishFixedSelectCount": 0,
-    "wishLimitedSelectCount": 0,
-    "isSelectCharacter": false,
-    "gachaCardRarityRates": [
-      {
-        "cardRarityType": "rarity_2",
-        "lotteryType": "normal",
-        "rate": 88.5
-      },
-      {
-        "cardRarityType": "rarity_3",
-        "lotteryType": "normal",
-        "rate": 8.5
-      },
-      {
-        "cardRarityType": "rarity_birthday",
-        "lotteryType": "normal",
-        "rate": 3.0
-      }
-    ],
-    "gachaDetails": [
-      {
-        "id": 224245,
-        "gachaId": 876,
-        "cardId": 94,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224246,
-        "gachaId": 876,
-        "cardId": 95,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224247,
-        "gachaId": 876,
-        "cardId": 169,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224248,
-        "gachaId": 876,
-        "cardId": 183,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224249,
-        "gachaId": 876,
-        "cardId": 299,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224250,
-        "gachaId": 876,
-        "cardId": 317,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224251,
-        "gachaId": 876,
-        "cardId": 347,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224252,
-        "gachaId": 876,
-        "cardId": 389,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224253,
-        "gachaId": 876,
-        "cardId": 502,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224254,
-        "gachaId": 876,
-        "cardId": 544,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224255,
-        "gachaId": 876,
-        "cardId": 562,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224256,
-        "gachaId": 876,
-        "cardId": 587,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224257,
-        "gachaId": 876,
-        "cardId": 639,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224258,
-        "gachaId": 876,
-        "cardId": 746,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224259,
-        "gachaId": 876,
-        "cardId": 757,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224260,
-        "gachaId": 876,
-        "cardId": 782,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224261,
-        "gachaId": 876,
-        "cardId": 839,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224262,
-        "gachaId": 876,
-        "cardId": 852,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224263,
-        "gachaId": 876,
-        "cardId": 942,
-        "weight": 1,
-        "isWish": false
-      },
-      {
-        "id": 224264,
-        "gachaId": 876,
-        "cardId": 1056,
-        "weight": 1,
-        "isWish": false
-      }
-    ],
-    "gachaBehaviors": [
-      {
-        "id": 3570,
-        "gachaId": 876,
-        "gachaBehaviorType": "normal",
-        "costResourceType": "gacha_ticket",
-        "costResourceId": 1,
-        "costResourceQuantity": 1,
-        "spinCount": 1,
-        "groupId": 1,
-        "priority": 1,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3571,
-        "gachaId": 876,
-        "gachaBehaviorType": "normal",
-        "costResourceType": "jewel",
-        "costResourceQuantity": 300,
-        "spinCount": 1,
-        "groupId": 1,
-        "priority": 2,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3572,
-        "gachaId": 876,
-        "gachaBehaviorType": "over_rarity_3_once",
-        "costResourceType": "gacha_ticket",
-        "costResourceId": 1,
-        "costResourceQuantity": 10,
-        "spinCount": 10,
-        "groupId": 2,
-        "priority": 1,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      },
-      {
-        "id": 3573,
-        "gachaId": 876,
-        "gachaBehaviorType": "over_rarity_3_once",
-        "costResourceType": "jewel",
-        "costResourceQuantity": 3000,
-        "spinCount": 10,
-        "groupId": 2,
-        "priority": 2,
-        "resourceCategory": "consume_resource",
-        "gachaSpinnableType": "any"
-      }
-    ],
-    "gachaPickups": [
-      {
-        "gachaId": 876,
-        "cardId": 1056
-      },
-      {
-        "gachaId": 876,
-        "cardId": 839
-      },
-      {
-        "gachaId": 876,
-        "cardId": 562
-      },
-      {
-        "gachaId": 876,
-        "cardId": 347
-      }
-    ],
-    "gachaInformation": {
-      "gachaId": 876,
-      "summary": "「[鏡音連]HAPPY ANNIVERSARY Memories招募」登場！\n\n這個招募將再次出現紀念日限定成員。\n只會出現過去登場過的[生日]，以及[★3]、[★2]的「鏡音連」。\n\n此外，在「[鏡音連]HAPPY ANNIVERSARY招募貼紙」交換所中，可交換能在[鏡音連]紀念日活動中使用的素材「慶典露水（黃色）」。\n\n【再次登場成員】\n・紀念日限定\n紀念日／[Happy Anniversary!! 2025] 鏡音連\n紀念日／[Happy Anniversary!! 2024] 鏡音連\n紀念日／[Happy Anniversary!! 2023]鏡音連\n紀念日／[Happy Anniversary!!] 鏡音連\n\n※本招募中出現的紀念日限定成員，僅會出現過去登場過的紀念日限定成員。\n※紀念日限定成員不會附帶演出服裝。\n※紀念日限定成員的稀有度為專屬的[紀念日]。\n※紀念日限定成員的專精特訓、技能升級所需經驗值與其餘稀有度不同。\n※紀念日限定成員無法進行特訓。\n※休息室中的紀念日限定成員可交換「心願碎片×300」。\n※紀念日限定成員今後仍有可能再次登場。\n\n■關於招募貼紙\n從「[鏡音連]HAPPY ANNIVERSARY 2026招募」、「[鏡音連]HAPPY ANNIVERSARY Memories招募」中獲得1位成員，即可獲得1張「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」。\n可使用100張「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」，交換「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」交換所內的成員。\n可使用1張「[鏡音連]HAPPY ANNIVERSARY招募貼紙」，交換「[鏡音連]HAPPY ANNIVERSARY招募貼紙」交換所內的「慶典露水（黃色）」150個，最多可交換200次。\n可使用1張「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」，交換「[鏡音連]HAPPY ANNIVERSARY 招募貼紙」交換所內的5個「心願碎片」。\n此外，在交換「[鏡音連]HAPPY ANNIVERSARY招募貼紙」交換所內的成員時，每交換1名成員，最多僅能使用5張「限定招募貼紙交換券」。\n※「慶典露水（黃色）」的交換期限到2026\/12\/29 23:59。\n\n■關於「慶典露水（黃色）」\n「慶典露水（黃色）」是可以在2026年的[鏡音連]紀念日活動中使用的素材。\n收集一定數量的「慶典露水（黃色）」，將其澆到出現在我的「世界」的限定區域「慶典的庭園」，就能獲得「鏡音連的慶典之花」，將慶典之花當作素材，便能製作可擺設於我的「世界」的[鏡音連]紀念日活動限定的家具。\n※「慶典露水（黃色）」只能在2026年的[鏡音連]紀念日活動期間使用。\n※「慶典露水（黃色）」不能用於明年後預定舉辦的[鏡音連]紀念日活動。\n※「慶典露水（黃色）」不能用於其他角色的生日、紀念日活動。",
-      "description": "・本招募只會出現過去登場過的[紀念日]，以及[★3]、[★2]的「鏡音連」。\n・本招募不會出現新登場的紀念日限定成員。\n・本招募不會出現★4成員。\n・可以消耗付費水晶使用的「1日1次付費招募」不適用於本招募。\n・「七彩通行證～PRECIOUS～」的特典「1日1次免費招募」不適用於本招募。\n・招募附贈點數不適用於本招募。\n・可以消耗免費水晶的招募也可以使用招募票券。\n・招募票券將代替免費水晶優先消耗。\n・優先消耗免費水晶。\n・出現的成員均為特訓前的狀態。\n・招募時可能會出現相同成員。\n・重複獲得的成員將自動送至休息室。\n・每1次招募都是依據成員出現機率獨立抽取。例如成員的出現機率為1%，並不代表抽100次該成員就一定會出現1次。\n・使用[10連招募]時，若沒有招募到任何一名★3以上的成員，則最後一次招募會改從必中出現機率表中重新抽取。\n・可以從出現機率分頁中確認成員的出現機率。\n・可以從招募頁面的成員詳情中確認再次登場成員的數值與技能。\n・在進行招募後強制關閉遊戲，或因中斷網路連線而未正常顯示招募結果畫面，仍會正常取得成員。請至成員清單或休息室確認。\n・2026年的[鏡音連]紀念日活動結束後，將無法使用「慶典露水（黃色）」。\n・可以到出現在我的「世界」的限定區域「慶典的庭園」中確認持有的「慶典露水（黃色）」。\n・「[鏡音連]HAPPY ANNIVERSARY招募貼紙」交換期限至2027\/1\/28 14:59為止。超過交換期限後，每1張招募貼紙會轉換為5個「心願碎片」。\n・本招募中再次登場的過去的紀念日限定成員，在本招募結束後將不會出現，但未來仍有可能再次登場。出現機率可能會與本次招募不同。\n・活動時間若有變更，恕不另行通知。"
-    }
-  },
-  {
     "id": 878,
     "gachaType": "normal",
     "name": "[2027新春]高級禮物招募",
@@ -166837,6 +165879,5853 @@
       "gachaId": 914,
       "summary": "「[小豆澤心羽]HAPPY BIRTHDAY Memories招募」登場！\n\n這個招募將再次出現生日限定成員。\n只會出現過去登場過的[生日]，以及[★3]、[★2]的「小豆澤心羽」。\n\n此外，在「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」交換所中，可交換能在[小豆澤心羽]生日活動中使用的素材「慶典露水（櫻桃紅）」。\n\n【再次登場成員】\n・生日限定\n生日／[Happy Birthday!! 2026] 小豆澤心羽\n生日／[Happy Birthday!! 2025] 小豆澤心羽\n生日／[Happy Birthday!! 2024] 小豆澤心羽\n生日／[Happy Birthday!!] 小豆澤心羽\n\n※本招募中出現的生日限定成員，僅會出現過去登場過的生日限定成員。\n※生日限定成員不會附帶演出服裝。\n※生日限定成員的稀有度為專屬的[生日]。\n※生日限定成員的專精特訓、技能升級所需經驗值與其餘稀有度不同。\n※生日限定成員無法進行特訓。\n※休息室中的生日限定成員可交換「心願碎片×300」。\n※生日限定成員今後仍有可能再次登場。\n\n■關於招募貼紙\n從「[小豆澤心羽]HAPPY BIRTHDAY 2027招募」、「[小豆澤心羽]HAPPY BIRTHDAY Memories招募」中獲得1位成員，即可獲得1張「[小豆澤心羽]HAPPY BIRTHDAY 招募貼紙」。\n可使用100張「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」，交換「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」交換所內的成員。\n可使用1張「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」，交換「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」交換所內的「慶典露水（櫻桃紅）」150個，最多可交換200次。\n可使用1張「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」，交換「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」交換所內的5個「心願碎片」。\n此外，在交換「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」交換所內的成員時，每交換1名成員，最多僅能使用5張「限定招募貼紙交換券」。\n※「慶典露水（櫻桃紅）」的交換期限到2027\/3\/4 23:59。\n\n■關於「慶典露水（櫻桃紅）」\n「慶典露水（櫻桃紅）」是可以在2027年的[小豆澤心羽]生日活動中使用的素材。\n收集一定數量的「慶典露水（櫻桃紅）」，將其澆到出現在我的「世界」的限定區域「慶典的庭園」，就能獲得「心羽的慶典之花」，將慶典之花當作素材，便能製作可擺設於我的「世界」的[小豆澤心羽]生日活動限定的家具。\n※「慶典露水（櫻桃紅）」只能在2027年的[小豆澤心羽]生日活動期間使用。\n※「慶典露水（櫻桃紅）」不能用於明年後預定舉辦的[小豆澤心羽]生日活動。\n※「慶典露水（櫻桃紅）」不能用於其他角色的生日、紀念日活動。",
       "description": "・本招募只會出現過去登場過的[生日]，以及[★3]、[★2]的「小豆澤心羽」。\n・本招募不會出現新登場的生日限定成員。\n・本招募不會出現★4成員。\n・可以消耗付費水晶使用的「1日1次付費招募」不適用於本招募。\n・「七彩通行證～PRECIOUS～」的特典「1日1次免費招募」不適用於本招募。\n・招募附贈點數不適用於本招募。\n・可以消耗免費水晶的招募也可以使用招募票券。\n・招募票券將代替免費水晶優先消耗。\n・優先消耗免費水晶。\n・出現的成員均為特訓前的狀態。\n・招募時可能會出現相同成員。\n・重複獲得的成員將自動送至休息室。\n・每1次招募都是依據成員出現機率獨立抽取。例如成員的出現機率為1%，並不代表抽100次該成員就一定會出現1次。\n・使用[10連招募]時，若沒有招募到任何一名★3以上的成員，則最後一次招募會改從必中出現機率表中重新抽取。\n・可以從出現機率分頁中確認成員的出現機率。\n・可以從招募頁面的成員詳情中確認再次登場成員的數值與技能。\n・在進行招募後強制關閉遊戲，或因中斷網路連線而未正常顯示招募結果畫面，仍會正常取得成員。請至成員清單或休息室確認。\n・2027年的[小豆澤心羽]生日活動結束後，將無法使用「慶典露水（櫻桃紅）」。\n・可以到出現在我的「世界」的限定區域「慶典的庭園」中確認持有的「慶典露水（櫻桃紅）」。\n・「[小豆澤心羽]HAPPY BIRTHDAY招募貼紙」交換期限至2027\/4\/3 14:59為止。超過交換期限後，每1張招募貼紙會轉換為5個「心願碎片」。\n・本招募中再次登場的過去的生日限定成員，在本招募結束後將不會出現，但未來仍有可能再次登場。出現機率可能會與本次招募不同。\n・活動時間若有變更，恕不另行通知。"
+    }
+  },
+  {
+    "id": 915,
+    "gachaType": "ceil",
+    "name": "Lunatic doll in the box招募",
+    "seq": 500,
+    "assetbundleName": "ab_gacha_915",
+    "startAt": 1803787200000,
+    "endAt": 1804651199000,
+    "isShowPeriod": true,
+    "gachaCeilItemId": 515,
+    "wishSelectCount": 0,
+    "wishFixedSelectCount": 0,
+    "wishLimitedSelectCount": 0,
+    "isSelectCharacter": false,
+    "gachaCardRarityRates": [
+      {
+        "cardRarityType": "rarity_2",
+        "lotteryType": "normal",
+        "rate": 88.5
+      },
+      {
+        "cardRarityType": "rarity_3",
+        "lotteryType": "normal",
+        "rate": 8.5
+      },
+      {
+        "cardRarityType": "rarity_4",
+        "lotteryType": "normal",
+        "rate": 3.0
+      }
+    ],
+    "gachaDetails": [
+      {
+        "id": 243558,
+        "gachaId": 915,
+        "cardId": 2,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243559,
+        "gachaId": 915,
+        "cardId": 3,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243560,
+        "gachaId": 915,
+        "cardId": 4,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243561,
+        "gachaId": 915,
+        "cardId": 6,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243562,
+        "gachaId": 915,
+        "cardId": 7,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243563,
+        "gachaId": 915,
+        "cardId": 10,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243564,
+        "gachaId": 915,
+        "cardId": 11,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243565,
+        "gachaId": 915,
+        "cardId": 14,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243566,
+        "gachaId": 915,
+        "cardId": 15,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243567,
+        "gachaId": 915,
+        "cardId": 18,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243568,
+        "gachaId": 915,
+        "cardId": 19,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243569,
+        "gachaId": 915,
+        "cardId": 22,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243570,
+        "gachaId": 915,
+        "cardId": 23,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243571,
+        "gachaId": 915,
+        "cardId": 26,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243572,
+        "gachaId": 915,
+        "cardId": 27,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243573,
+        "gachaId": 915,
+        "cardId": 30,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243574,
+        "gachaId": 915,
+        "cardId": 31,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243575,
+        "gachaId": 915,
+        "cardId": 34,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243576,
+        "gachaId": 915,
+        "cardId": 35,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243577,
+        "gachaId": 915,
+        "cardId": 38,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243578,
+        "gachaId": 915,
+        "cardId": 39,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243579,
+        "gachaId": 915,
+        "cardId": 42,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243580,
+        "gachaId": 915,
+        "cardId": 43,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243581,
+        "gachaId": 915,
+        "cardId": 46,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243582,
+        "gachaId": 915,
+        "cardId": 47,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243583,
+        "gachaId": 915,
+        "cardId": 50,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243584,
+        "gachaId": 915,
+        "cardId": 51,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243585,
+        "gachaId": 915,
+        "cardId": 54,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243586,
+        "gachaId": 915,
+        "cardId": 55,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243587,
+        "gachaId": 915,
+        "cardId": 58,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243588,
+        "gachaId": 915,
+        "cardId": 59,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243589,
+        "gachaId": 915,
+        "cardId": 62,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243590,
+        "gachaId": 915,
+        "cardId": 63,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243591,
+        "gachaId": 915,
+        "cardId": 66,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243592,
+        "gachaId": 915,
+        "cardId": 67,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243593,
+        "gachaId": 915,
+        "cardId": 70,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243594,
+        "gachaId": 915,
+        "cardId": 71,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243595,
+        "gachaId": 915,
+        "cardId": 74,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243596,
+        "gachaId": 915,
+        "cardId": 75,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243597,
+        "gachaId": 915,
+        "cardId": 78,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243598,
+        "gachaId": 915,
+        "cardId": 79,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243599,
+        "gachaId": 915,
+        "cardId": 82,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243600,
+        "gachaId": 915,
+        "cardId": 83,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243601,
+        "gachaId": 915,
+        "cardId": 84,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243602,
+        "gachaId": 915,
+        "cardId": 85,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243603,
+        "gachaId": 915,
+        "cardId": 86,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243604,
+        "gachaId": 915,
+        "cardId": 87,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243605,
+        "gachaId": 915,
+        "cardId": 88,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243606,
+        "gachaId": 915,
+        "cardId": 90,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243607,
+        "gachaId": 915,
+        "cardId": 91,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243608,
+        "gachaId": 915,
+        "cardId": 92,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243609,
+        "gachaId": 915,
+        "cardId": 94,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243610,
+        "gachaId": 915,
+        "cardId": 95,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243611,
+        "gachaId": 915,
+        "cardId": 96,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243612,
+        "gachaId": 915,
+        "cardId": 98,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243613,
+        "gachaId": 915,
+        "cardId": 99,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243614,
+        "gachaId": 915,
+        "cardId": 102,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243615,
+        "gachaId": 915,
+        "cardId": 103,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243616,
+        "gachaId": 915,
+        "cardId": 106,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243617,
+        "gachaId": 915,
+        "cardId": 107,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243618,
+        "gachaId": 915,
+        "cardId": 109,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243619,
+        "gachaId": 915,
+        "cardId": 110,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243620,
+        "gachaId": 915,
+        "cardId": 111,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243621,
+        "gachaId": 915,
+        "cardId": 112,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243622,
+        "gachaId": 915,
+        "cardId": 113,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243623,
+        "gachaId": 915,
+        "cardId": 114,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243624,
+        "gachaId": 915,
+        "cardId": 115,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243625,
+        "gachaId": 915,
+        "cardId": 116,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243626,
+        "gachaId": 915,
+        "cardId": 117,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243627,
+        "gachaId": 915,
+        "cardId": 118,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243628,
+        "gachaId": 915,
+        "cardId": 119,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243629,
+        "gachaId": 915,
+        "cardId": 120,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243630,
+        "gachaId": 915,
+        "cardId": 121,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243631,
+        "gachaId": 915,
+        "cardId": 122,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243632,
+        "gachaId": 915,
+        "cardId": 123,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243633,
+        "gachaId": 915,
+        "cardId": 124,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243634,
+        "gachaId": 915,
+        "cardId": 125,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243635,
+        "gachaId": 915,
+        "cardId": 126,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243636,
+        "gachaId": 915,
+        "cardId": 127,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243637,
+        "gachaId": 915,
+        "cardId": 128,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243638,
+        "gachaId": 915,
+        "cardId": 129,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243639,
+        "gachaId": 915,
+        "cardId": 130,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243640,
+        "gachaId": 915,
+        "cardId": 131,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243641,
+        "gachaId": 915,
+        "cardId": 132,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243642,
+        "gachaId": 915,
+        "cardId": 133,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243643,
+        "gachaId": 915,
+        "cardId": 134,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243644,
+        "gachaId": 915,
+        "cardId": 135,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243645,
+        "gachaId": 915,
+        "cardId": 136,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243646,
+        "gachaId": 915,
+        "cardId": 137,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243647,
+        "gachaId": 915,
+        "cardId": 138,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243648,
+        "gachaId": 915,
+        "cardId": 139,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243649,
+        "gachaId": 915,
+        "cardId": 140,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243650,
+        "gachaId": 915,
+        "cardId": 141,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243651,
+        "gachaId": 915,
+        "cardId": 142,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243652,
+        "gachaId": 915,
+        "cardId": 143,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243653,
+        "gachaId": 915,
+        "cardId": 144,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243654,
+        "gachaId": 915,
+        "cardId": 145,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243655,
+        "gachaId": 915,
+        "cardId": 146,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243656,
+        "gachaId": 915,
+        "cardId": 147,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243657,
+        "gachaId": 915,
+        "cardId": 148,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243658,
+        "gachaId": 915,
+        "cardId": 149,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243659,
+        "gachaId": 915,
+        "cardId": 150,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243660,
+        "gachaId": 915,
+        "cardId": 151,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243661,
+        "gachaId": 915,
+        "cardId": 152,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243662,
+        "gachaId": 915,
+        "cardId": 153,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243663,
+        "gachaId": 915,
+        "cardId": 154,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243664,
+        "gachaId": 915,
+        "cardId": 155,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243665,
+        "gachaId": 915,
+        "cardId": 156,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243666,
+        "gachaId": 915,
+        "cardId": 157,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243667,
+        "gachaId": 915,
+        "cardId": 158,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243668,
+        "gachaId": 915,
+        "cardId": 159,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243669,
+        "gachaId": 915,
+        "cardId": 160,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243670,
+        "gachaId": 915,
+        "cardId": 161,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243671,
+        "gachaId": 915,
+        "cardId": 162,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243672,
+        "gachaId": 915,
+        "cardId": 163,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243673,
+        "gachaId": 915,
+        "cardId": 164,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243674,
+        "gachaId": 915,
+        "cardId": 165,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243675,
+        "gachaId": 915,
+        "cardId": 166,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243676,
+        "gachaId": 915,
+        "cardId": 167,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243677,
+        "gachaId": 915,
+        "cardId": 168,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243678,
+        "gachaId": 915,
+        "cardId": 169,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243679,
+        "gachaId": 915,
+        "cardId": 170,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243680,
+        "gachaId": 915,
+        "cardId": 171,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243681,
+        "gachaId": 915,
+        "cardId": 172,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243682,
+        "gachaId": 915,
+        "cardId": 173,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243683,
+        "gachaId": 915,
+        "cardId": 174,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243684,
+        "gachaId": 915,
+        "cardId": 175,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243685,
+        "gachaId": 915,
+        "cardId": 176,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243686,
+        "gachaId": 915,
+        "cardId": 177,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243687,
+        "gachaId": 915,
+        "cardId": 178,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243688,
+        "gachaId": 915,
+        "cardId": 179,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243689,
+        "gachaId": 915,
+        "cardId": 182,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243690,
+        "gachaId": 915,
+        "cardId": 183,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243691,
+        "gachaId": 915,
+        "cardId": 184,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243692,
+        "gachaId": 915,
+        "cardId": 185,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243693,
+        "gachaId": 915,
+        "cardId": 186,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243694,
+        "gachaId": 915,
+        "cardId": 187,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243695,
+        "gachaId": 915,
+        "cardId": 188,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243696,
+        "gachaId": 915,
+        "cardId": 189,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243697,
+        "gachaId": 915,
+        "cardId": 190,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243698,
+        "gachaId": 915,
+        "cardId": 191,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243699,
+        "gachaId": 915,
+        "cardId": 192,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243700,
+        "gachaId": 915,
+        "cardId": 193,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243701,
+        "gachaId": 915,
+        "cardId": 194,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243702,
+        "gachaId": 915,
+        "cardId": 197,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243703,
+        "gachaId": 915,
+        "cardId": 198,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243704,
+        "gachaId": 915,
+        "cardId": 199,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243705,
+        "gachaId": 915,
+        "cardId": 200,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243706,
+        "gachaId": 915,
+        "cardId": 201,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243707,
+        "gachaId": 915,
+        "cardId": 202,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243708,
+        "gachaId": 915,
+        "cardId": 203,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243709,
+        "gachaId": 915,
+        "cardId": 204,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243710,
+        "gachaId": 915,
+        "cardId": 205,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243711,
+        "gachaId": 915,
+        "cardId": 206,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243712,
+        "gachaId": 915,
+        "cardId": 207,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243713,
+        "gachaId": 915,
+        "cardId": 208,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243714,
+        "gachaId": 915,
+        "cardId": 209,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243715,
+        "gachaId": 915,
+        "cardId": 210,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243716,
+        "gachaId": 915,
+        "cardId": 211,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243717,
+        "gachaId": 915,
+        "cardId": 214,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243718,
+        "gachaId": 915,
+        "cardId": 215,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243719,
+        "gachaId": 915,
+        "cardId": 216,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243720,
+        "gachaId": 915,
+        "cardId": 217,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243721,
+        "gachaId": 915,
+        "cardId": 218,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243722,
+        "gachaId": 915,
+        "cardId": 219,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243723,
+        "gachaId": 915,
+        "cardId": 220,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243724,
+        "gachaId": 915,
+        "cardId": 221,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243725,
+        "gachaId": 915,
+        "cardId": 222,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243726,
+        "gachaId": 915,
+        "cardId": 223,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243727,
+        "gachaId": 915,
+        "cardId": 224,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243728,
+        "gachaId": 915,
+        "cardId": 225,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243729,
+        "gachaId": 915,
+        "cardId": 226,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243730,
+        "gachaId": 915,
+        "cardId": 229,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243731,
+        "gachaId": 915,
+        "cardId": 230,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243732,
+        "gachaId": 915,
+        "cardId": 231,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243733,
+        "gachaId": 915,
+        "cardId": 232,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243734,
+        "gachaId": 915,
+        "cardId": 233,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243735,
+        "gachaId": 915,
+        "cardId": 234,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243736,
+        "gachaId": 915,
+        "cardId": 235,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243737,
+        "gachaId": 915,
+        "cardId": 236,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243738,
+        "gachaId": 915,
+        "cardId": 237,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243739,
+        "gachaId": 915,
+        "cardId": 238,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243740,
+        "gachaId": 915,
+        "cardId": 239,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243741,
+        "gachaId": 915,
+        "cardId": 240,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243742,
+        "gachaId": 915,
+        "cardId": 241,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243743,
+        "gachaId": 915,
+        "cardId": 244,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243744,
+        "gachaId": 915,
+        "cardId": 245,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243745,
+        "gachaId": 915,
+        "cardId": 246,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243746,
+        "gachaId": 915,
+        "cardId": 247,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243747,
+        "gachaId": 915,
+        "cardId": 248,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243748,
+        "gachaId": 915,
+        "cardId": 249,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243749,
+        "gachaId": 915,
+        "cardId": 250,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243750,
+        "gachaId": 915,
+        "cardId": 251,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243751,
+        "gachaId": 915,
+        "cardId": 252,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243752,
+        "gachaId": 915,
+        "cardId": 253,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243753,
+        "gachaId": 915,
+        "cardId": 254,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243754,
+        "gachaId": 915,
+        "cardId": 255,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243755,
+        "gachaId": 915,
+        "cardId": 256,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243756,
+        "gachaId": 915,
+        "cardId": 257,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243757,
+        "gachaId": 915,
+        "cardId": 258,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243758,
+        "gachaId": 915,
+        "cardId": 261,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243759,
+        "gachaId": 915,
+        "cardId": 262,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243760,
+        "gachaId": 915,
+        "cardId": 263,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243761,
+        "gachaId": 915,
+        "cardId": 264,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243762,
+        "gachaId": 915,
+        "cardId": 265,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243763,
+        "gachaId": 915,
+        "cardId": 266,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243764,
+        "gachaId": 915,
+        "cardId": 267,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243765,
+        "gachaId": 915,
+        "cardId": 268,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243766,
+        "gachaId": 915,
+        "cardId": 269,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243767,
+        "gachaId": 915,
+        "cardId": 270,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243768,
+        "gachaId": 915,
+        "cardId": 271,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243769,
+        "gachaId": 915,
+        "cardId": 272,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243770,
+        "gachaId": 915,
+        "cardId": 273,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243771,
+        "gachaId": 915,
+        "cardId": 276,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243772,
+        "gachaId": 915,
+        "cardId": 277,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243773,
+        "gachaId": 915,
+        "cardId": 278,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243774,
+        "gachaId": 915,
+        "cardId": 279,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243775,
+        "gachaId": 915,
+        "cardId": 280,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243776,
+        "gachaId": 915,
+        "cardId": 281,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243777,
+        "gachaId": 915,
+        "cardId": 282,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243778,
+        "gachaId": 915,
+        "cardId": 283,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243779,
+        "gachaId": 915,
+        "cardId": 284,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243780,
+        "gachaId": 915,
+        "cardId": 285,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243781,
+        "gachaId": 915,
+        "cardId": 286,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243782,
+        "gachaId": 915,
+        "cardId": 287,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243783,
+        "gachaId": 915,
+        "cardId": 288,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243784,
+        "gachaId": 915,
+        "cardId": 294,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243785,
+        "gachaId": 915,
+        "cardId": 296,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243786,
+        "gachaId": 915,
+        "cardId": 297,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243787,
+        "gachaId": 915,
+        "cardId": 298,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243788,
+        "gachaId": 915,
+        "cardId": 299,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243789,
+        "gachaId": 915,
+        "cardId": 300,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243790,
+        "gachaId": 915,
+        "cardId": 301,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243791,
+        "gachaId": 915,
+        "cardId": 302,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243792,
+        "gachaId": 915,
+        "cardId": 303,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243793,
+        "gachaId": 915,
+        "cardId": 304,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243794,
+        "gachaId": 915,
+        "cardId": 305,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243795,
+        "gachaId": 915,
+        "cardId": 309,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243796,
+        "gachaId": 915,
+        "cardId": 310,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243797,
+        "gachaId": 915,
+        "cardId": 311,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243798,
+        "gachaId": 915,
+        "cardId": 313,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243799,
+        "gachaId": 915,
+        "cardId": 314,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243800,
+        "gachaId": 915,
+        "cardId": 315,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243801,
+        "gachaId": 915,
+        "cardId": 316,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243802,
+        "gachaId": 915,
+        "cardId": 317,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243803,
+        "gachaId": 915,
+        "cardId": 319,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243804,
+        "gachaId": 915,
+        "cardId": 320,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243805,
+        "gachaId": 915,
+        "cardId": 321,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243806,
+        "gachaId": 915,
+        "cardId": 322,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243807,
+        "gachaId": 915,
+        "cardId": 323,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243808,
+        "gachaId": 915,
+        "cardId": 326,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243809,
+        "gachaId": 915,
+        "cardId": 327,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243810,
+        "gachaId": 915,
+        "cardId": 328,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243811,
+        "gachaId": 915,
+        "cardId": 330,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243812,
+        "gachaId": 915,
+        "cardId": 331,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243813,
+        "gachaId": 915,
+        "cardId": 332,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243814,
+        "gachaId": 915,
+        "cardId": 333,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243815,
+        "gachaId": 915,
+        "cardId": 334,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243816,
+        "gachaId": 915,
+        "cardId": 341,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243817,
+        "gachaId": 915,
+        "cardId": 342,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243818,
+        "gachaId": 915,
+        "cardId": 343,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243819,
+        "gachaId": 915,
+        "cardId": 344,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243820,
+        "gachaId": 915,
+        "cardId": 345,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243821,
+        "gachaId": 915,
+        "cardId": 353,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243822,
+        "gachaId": 915,
+        "cardId": 354,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243823,
+        "gachaId": 915,
+        "cardId": 356,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243824,
+        "gachaId": 915,
+        "cardId": 357,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243825,
+        "gachaId": 915,
+        "cardId": 358,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243826,
+        "gachaId": 915,
+        "cardId": 359,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243827,
+        "gachaId": 915,
+        "cardId": 360,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243828,
+        "gachaId": 915,
+        "cardId": 361,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243829,
+        "gachaId": 915,
+        "cardId": 362,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243830,
+        "gachaId": 915,
+        "cardId": 363,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243831,
+        "gachaId": 915,
+        "cardId": 364,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243832,
+        "gachaId": 915,
+        "cardId": 365,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243833,
+        "gachaId": 915,
+        "cardId": 371,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243834,
+        "gachaId": 915,
+        "cardId": 372,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243835,
+        "gachaId": 915,
+        "cardId": 373,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243836,
+        "gachaId": 915,
+        "cardId": 374,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243837,
+        "gachaId": 915,
+        "cardId": 375,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243838,
+        "gachaId": 915,
+        "cardId": 376,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243839,
+        "gachaId": 915,
+        "cardId": 377,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243840,
+        "gachaId": 915,
+        "cardId": 380,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243841,
+        "gachaId": 915,
+        "cardId": 381,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243842,
+        "gachaId": 915,
+        "cardId": 382,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243843,
+        "gachaId": 915,
+        "cardId": 383,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243844,
+        "gachaId": 915,
+        "cardId": 384,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243845,
+        "gachaId": 915,
+        "cardId": 388,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243846,
+        "gachaId": 915,
+        "cardId": 389,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243847,
+        "gachaId": 915,
+        "cardId": 391,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243848,
+        "gachaId": 915,
+        "cardId": 392,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243849,
+        "gachaId": 915,
+        "cardId": 393,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243850,
+        "gachaId": 915,
+        "cardId": 394,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243851,
+        "gachaId": 915,
+        "cardId": 395,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243852,
+        "gachaId": 915,
+        "cardId": 397,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243853,
+        "gachaId": 915,
+        "cardId": 398,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243854,
+        "gachaId": 915,
+        "cardId": 399,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243855,
+        "gachaId": 915,
+        "cardId": 400,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243856,
+        "gachaId": 915,
+        "cardId": 401,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243857,
+        "gachaId": 915,
+        "cardId": 408,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243858,
+        "gachaId": 915,
+        "cardId": 409,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243859,
+        "gachaId": 915,
+        "cardId": 410,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243860,
+        "gachaId": 915,
+        "cardId": 411,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243861,
+        "gachaId": 915,
+        "cardId": 412,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243862,
+        "gachaId": 915,
+        "cardId": 413,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243863,
+        "gachaId": 915,
+        "cardId": 414,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243864,
+        "gachaId": 915,
+        "cardId": 416,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243865,
+        "gachaId": 915,
+        "cardId": 417,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243866,
+        "gachaId": 915,
+        "cardId": 418,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243867,
+        "gachaId": 915,
+        "cardId": 419,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243868,
+        "gachaId": 915,
+        "cardId": 420,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243869,
+        "gachaId": 915,
+        "cardId": 425,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243870,
+        "gachaId": 915,
+        "cardId": 426,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243871,
+        "gachaId": 915,
+        "cardId": 428,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243872,
+        "gachaId": 915,
+        "cardId": 429,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243873,
+        "gachaId": 915,
+        "cardId": 430,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243874,
+        "gachaId": 915,
+        "cardId": 431,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243875,
+        "gachaId": 915,
+        "cardId": 432,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243876,
+        "gachaId": 915,
+        "cardId": 434,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243877,
+        "gachaId": 915,
+        "cardId": 435,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243878,
+        "gachaId": 915,
+        "cardId": 436,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243879,
+        "gachaId": 915,
+        "cardId": 437,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243880,
+        "gachaId": 915,
+        "cardId": 438,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243881,
+        "gachaId": 915,
+        "cardId": 443,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243882,
+        "gachaId": 915,
+        "cardId": 444,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243883,
+        "gachaId": 915,
+        "cardId": 445,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243884,
+        "gachaId": 915,
+        "cardId": 446,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243885,
+        "gachaId": 915,
+        "cardId": 447,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243886,
+        "gachaId": 915,
+        "cardId": 448,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243887,
+        "gachaId": 915,
+        "cardId": 449,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243888,
+        "gachaId": 915,
+        "cardId": 450,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243889,
+        "gachaId": 915,
+        "cardId": 451,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243890,
+        "gachaId": 915,
+        "cardId": 452,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243891,
+        "gachaId": 915,
+        "cardId": 453,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243892,
+        "gachaId": 915,
+        "cardId": 454,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243893,
+        "gachaId": 915,
+        "cardId": 461,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243894,
+        "gachaId": 915,
+        "cardId": 462,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243895,
+        "gachaId": 915,
+        "cardId": 463,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243896,
+        "gachaId": 915,
+        "cardId": 464,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243897,
+        "gachaId": 915,
+        "cardId": 465,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243898,
+        "gachaId": 915,
+        "cardId": 466,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243899,
+        "gachaId": 915,
+        "cardId": 467,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243900,
+        "gachaId": 915,
+        "cardId": 469,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243901,
+        "gachaId": 915,
+        "cardId": 470,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243902,
+        "gachaId": 915,
+        "cardId": 471,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243903,
+        "gachaId": 915,
+        "cardId": 472,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243904,
+        "gachaId": 915,
+        "cardId": 473,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243905,
+        "gachaId": 915,
+        "cardId": 478,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243906,
+        "gachaId": 915,
+        "cardId": 479,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243907,
+        "gachaId": 915,
+        "cardId": 481,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243908,
+        "gachaId": 915,
+        "cardId": 482,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243909,
+        "gachaId": 915,
+        "cardId": 483,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243910,
+        "gachaId": 915,
+        "cardId": 484,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243911,
+        "gachaId": 915,
+        "cardId": 485,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243912,
+        "gachaId": 915,
+        "cardId": 486,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243913,
+        "gachaId": 915,
+        "cardId": 487,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243914,
+        "gachaId": 915,
+        "cardId": 488,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243915,
+        "gachaId": 915,
+        "cardId": 489,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243916,
+        "gachaId": 915,
+        "cardId": 490,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243917,
+        "gachaId": 915,
+        "cardId": 496,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243918,
+        "gachaId": 915,
+        "cardId": 497,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243919,
+        "gachaId": 915,
+        "cardId": 499,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243920,
+        "gachaId": 915,
+        "cardId": 500,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243921,
+        "gachaId": 915,
+        "cardId": 501,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243922,
+        "gachaId": 915,
+        "cardId": 502,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243923,
+        "gachaId": 915,
+        "cardId": 503,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243924,
+        "gachaId": 915,
+        "cardId": 504,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243925,
+        "gachaId": 915,
+        "cardId": 505,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243926,
+        "gachaId": 915,
+        "cardId": 506,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243927,
+        "gachaId": 915,
+        "cardId": 507,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243928,
+        "gachaId": 915,
+        "cardId": 508,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243929,
+        "gachaId": 915,
+        "cardId": 515,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243930,
+        "gachaId": 915,
+        "cardId": 517,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243931,
+        "gachaId": 915,
+        "cardId": 518,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243932,
+        "gachaId": 915,
+        "cardId": 519,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243933,
+        "gachaId": 915,
+        "cardId": 520,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243934,
+        "gachaId": 915,
+        "cardId": 521,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243935,
+        "gachaId": 915,
+        "cardId": 522,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243936,
+        "gachaId": 915,
+        "cardId": 523,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243937,
+        "gachaId": 915,
+        "cardId": 524,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243938,
+        "gachaId": 915,
+        "cardId": 525,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243939,
+        "gachaId": 915,
+        "cardId": 526,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243940,
+        "gachaId": 915,
+        "cardId": 531,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243941,
+        "gachaId": 915,
+        "cardId": 532,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243942,
+        "gachaId": 915,
+        "cardId": 535,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243943,
+        "gachaId": 915,
+        "cardId": 536,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243944,
+        "gachaId": 915,
+        "cardId": 537,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243945,
+        "gachaId": 915,
+        "cardId": 538,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243946,
+        "gachaId": 915,
+        "cardId": 539,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243947,
+        "gachaId": 915,
+        "cardId": 540,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243948,
+        "gachaId": 915,
+        "cardId": 541,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243949,
+        "gachaId": 915,
+        "cardId": 542,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243950,
+        "gachaId": 915,
+        "cardId": 543,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243951,
+        "gachaId": 915,
+        "cardId": 544,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243952,
+        "gachaId": 915,
+        "cardId": 548,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243953,
+        "gachaId": 915,
+        "cardId": 549,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243954,
+        "gachaId": 915,
+        "cardId": 551,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243955,
+        "gachaId": 915,
+        "cardId": 552,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243956,
+        "gachaId": 915,
+        "cardId": 553,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243957,
+        "gachaId": 915,
+        "cardId": 554,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243958,
+        "gachaId": 915,
+        "cardId": 555,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243959,
+        "gachaId": 915,
+        "cardId": 556,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243960,
+        "gachaId": 915,
+        "cardId": 557,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243961,
+        "gachaId": 915,
+        "cardId": 558,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243962,
+        "gachaId": 915,
+        "cardId": 559,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243963,
+        "gachaId": 915,
+        "cardId": 560,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243964,
+        "gachaId": 915,
+        "cardId": 568,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243965,
+        "gachaId": 915,
+        "cardId": 569,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243966,
+        "gachaId": 915,
+        "cardId": 571,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243967,
+        "gachaId": 915,
+        "cardId": 572,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243968,
+        "gachaId": 915,
+        "cardId": 573,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243969,
+        "gachaId": 915,
+        "cardId": 574,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243970,
+        "gachaId": 915,
+        "cardId": 575,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243971,
+        "gachaId": 915,
+        "cardId": 576,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243972,
+        "gachaId": 915,
+        "cardId": 577,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243973,
+        "gachaId": 915,
+        "cardId": 578,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243974,
+        "gachaId": 915,
+        "cardId": 579,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243975,
+        "gachaId": 915,
+        "cardId": 580,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243976,
+        "gachaId": 915,
+        "cardId": 586,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243977,
+        "gachaId": 915,
+        "cardId": 587,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243978,
+        "gachaId": 915,
+        "cardId": 589,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243979,
+        "gachaId": 915,
+        "cardId": 590,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243980,
+        "gachaId": 915,
+        "cardId": 591,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243981,
+        "gachaId": 915,
+        "cardId": 592,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243982,
+        "gachaId": 915,
+        "cardId": 593,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243983,
+        "gachaId": 915,
+        "cardId": 595,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243984,
+        "gachaId": 915,
+        "cardId": 596,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243985,
+        "gachaId": 915,
+        "cardId": 597,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243986,
+        "gachaId": 915,
+        "cardId": 598,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243987,
+        "gachaId": 915,
+        "cardId": 599,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243988,
+        "gachaId": 915,
+        "cardId": 603,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243989,
+        "gachaId": 915,
+        "cardId": 604,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243990,
+        "gachaId": 915,
+        "cardId": 606,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243991,
+        "gachaId": 915,
+        "cardId": 607,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243992,
+        "gachaId": 915,
+        "cardId": 608,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243993,
+        "gachaId": 915,
+        "cardId": 609,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243994,
+        "gachaId": 915,
+        "cardId": 610,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243995,
+        "gachaId": 915,
+        "cardId": 612,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243996,
+        "gachaId": 915,
+        "cardId": 613,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243997,
+        "gachaId": 915,
+        "cardId": 614,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 243998,
+        "gachaId": 915,
+        "cardId": 615,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 243999,
+        "gachaId": 915,
+        "cardId": 616,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244000,
+        "gachaId": 915,
+        "cardId": 623,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244001,
+        "gachaId": 915,
+        "cardId": 624,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244002,
+        "gachaId": 915,
+        "cardId": 625,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244003,
+        "gachaId": 915,
+        "cardId": 626,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244004,
+        "gachaId": 915,
+        "cardId": 627,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244005,
+        "gachaId": 915,
+        "cardId": 628,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244006,
+        "gachaId": 915,
+        "cardId": 630,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244007,
+        "gachaId": 915,
+        "cardId": 631,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244008,
+        "gachaId": 915,
+        "cardId": 632,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244009,
+        "gachaId": 915,
+        "cardId": 633,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244010,
+        "gachaId": 915,
+        "cardId": 634,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244011,
+        "gachaId": 915,
+        "cardId": 639,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244012,
+        "gachaId": 915,
+        "cardId": 640,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244013,
+        "gachaId": 915,
+        "cardId": 642,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244014,
+        "gachaId": 915,
+        "cardId": 643,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244015,
+        "gachaId": 915,
+        "cardId": 644,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244016,
+        "gachaId": 915,
+        "cardId": 645,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244017,
+        "gachaId": 915,
+        "cardId": 646,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244018,
+        "gachaId": 915,
+        "cardId": 648,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244019,
+        "gachaId": 915,
+        "cardId": 649,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244020,
+        "gachaId": 915,
+        "cardId": 650,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244021,
+        "gachaId": 915,
+        "cardId": 651,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244022,
+        "gachaId": 915,
+        "cardId": 652,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244023,
+        "gachaId": 915,
+        "cardId": 657,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244024,
+        "gachaId": 915,
+        "cardId": 658,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244025,
+        "gachaId": 915,
+        "cardId": 659,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244026,
+        "gachaId": 915,
+        "cardId": 660,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244027,
+        "gachaId": 915,
+        "cardId": 661,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244028,
+        "gachaId": 915,
+        "cardId": 662,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244029,
+        "gachaId": 915,
+        "cardId": 663,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244030,
+        "gachaId": 915,
+        "cardId": 664,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244031,
+        "gachaId": 915,
+        "cardId": 665,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244032,
+        "gachaId": 915,
+        "cardId": 666,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244033,
+        "gachaId": 915,
+        "cardId": 667,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244034,
+        "gachaId": 915,
+        "cardId": 668,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244035,
+        "gachaId": 915,
+        "cardId": 675,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244036,
+        "gachaId": 915,
+        "cardId": 676,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244037,
+        "gachaId": 915,
+        "cardId": 677,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244038,
+        "gachaId": 915,
+        "cardId": 678,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244039,
+        "gachaId": 915,
+        "cardId": 679,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244040,
+        "gachaId": 915,
+        "cardId": 680,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244041,
+        "gachaId": 915,
+        "cardId": 681,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244042,
+        "gachaId": 915,
+        "cardId": 683,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244043,
+        "gachaId": 915,
+        "cardId": 684,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244044,
+        "gachaId": 915,
+        "cardId": 685,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244045,
+        "gachaId": 915,
+        "cardId": 686,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244046,
+        "gachaId": 915,
+        "cardId": 687,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244047,
+        "gachaId": 915,
+        "cardId": 692,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244048,
+        "gachaId": 915,
+        "cardId": 693,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244049,
+        "gachaId": 915,
+        "cardId": 694,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244050,
+        "gachaId": 915,
+        "cardId": 695,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244051,
+        "gachaId": 915,
+        "cardId": 696,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244052,
+        "gachaId": 915,
+        "cardId": 697,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244053,
+        "gachaId": 915,
+        "cardId": 698,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244054,
+        "gachaId": 915,
+        "cardId": 700,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244055,
+        "gachaId": 915,
+        "cardId": 701,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244056,
+        "gachaId": 915,
+        "cardId": 702,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244057,
+        "gachaId": 915,
+        "cardId": 703,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244058,
+        "gachaId": 915,
+        "cardId": 704,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244059,
+        "gachaId": 915,
+        "cardId": 711,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244060,
+        "gachaId": 915,
+        "cardId": 712,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244061,
+        "gachaId": 915,
+        "cardId": 714,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244062,
+        "gachaId": 915,
+        "cardId": 715,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244063,
+        "gachaId": 915,
+        "cardId": 716,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244064,
+        "gachaId": 915,
+        "cardId": 717,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244065,
+        "gachaId": 915,
+        "cardId": 718,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244066,
+        "gachaId": 915,
+        "cardId": 719,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244067,
+        "gachaId": 915,
+        "cardId": 720,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244068,
+        "gachaId": 915,
+        "cardId": 721,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244069,
+        "gachaId": 915,
+        "cardId": 722,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244070,
+        "gachaId": 915,
+        "cardId": 723,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244071,
+        "gachaId": 915,
+        "cardId": 724,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244072,
+        "gachaId": 915,
+        "cardId": 725,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244073,
+        "gachaId": 915,
+        "cardId": 726,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244074,
+        "gachaId": 915,
+        "cardId": 727,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244075,
+        "gachaId": 915,
+        "cardId": 728,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244076,
+        "gachaId": 915,
+        "cardId": 729,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244077,
+        "gachaId": 915,
+        "cardId": 730,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244078,
+        "gachaId": 915,
+        "cardId": 731,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244079,
+        "gachaId": 915,
+        "cardId": 732,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244080,
+        "gachaId": 915,
+        "cardId": 733,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244081,
+        "gachaId": 915,
+        "cardId": 734,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244082,
+        "gachaId": 915,
+        "cardId": 735,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244083,
+        "gachaId": 915,
+        "cardId": 736,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244084,
+        "gachaId": 915,
+        "cardId": 737,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244085,
+        "gachaId": 915,
+        "cardId": 738,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244086,
+        "gachaId": 915,
+        "cardId": 739,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244087,
+        "gachaId": 915,
+        "cardId": 740,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244088,
+        "gachaId": 915,
+        "cardId": 741,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244089,
+        "gachaId": 915,
+        "cardId": 742,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244090,
+        "gachaId": 915,
+        "cardId": 743,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244091,
+        "gachaId": 915,
+        "cardId": 744,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244092,
+        "gachaId": 915,
+        "cardId": 745,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244093,
+        "gachaId": 915,
+        "cardId": 746,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244094,
+        "gachaId": 915,
+        "cardId": 747,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244095,
+        "gachaId": 915,
+        "cardId": 748,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244096,
+        "gachaId": 915,
+        "cardId": 749,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244097,
+        "gachaId": 915,
+        "cardId": 750,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244098,
+        "gachaId": 915,
+        "cardId": 751,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244099,
+        "gachaId": 915,
+        "cardId": 752,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244100,
+        "gachaId": 915,
+        "cardId": 753,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244101,
+        "gachaId": 915,
+        "cardId": 754,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244102,
+        "gachaId": 915,
+        "cardId": 755,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244103,
+        "gachaId": 915,
+        "cardId": 756,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244104,
+        "gachaId": 915,
+        "cardId": 757,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244105,
+        "gachaId": 915,
+        "cardId": 758,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244106,
+        "gachaId": 915,
+        "cardId": 759,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244107,
+        "gachaId": 915,
+        "cardId": 766,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244108,
+        "gachaId": 915,
+        "cardId": 768,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244109,
+        "gachaId": 915,
+        "cardId": 769,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244110,
+        "gachaId": 915,
+        "cardId": 770,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244111,
+        "gachaId": 915,
+        "cardId": 771,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244112,
+        "gachaId": 915,
+        "cardId": 772,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244113,
+        "gachaId": 915,
+        "cardId": 773,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244114,
+        "gachaId": 915,
+        "cardId": 774,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244115,
+        "gachaId": 915,
+        "cardId": 775,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244116,
+        "gachaId": 915,
+        "cardId": 776,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244117,
+        "gachaId": 915,
+        "cardId": 777,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244118,
+        "gachaId": 915,
+        "cardId": 782,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244119,
+        "gachaId": 915,
+        "cardId": 783,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244120,
+        "gachaId": 915,
+        "cardId": 789,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244121,
+        "gachaId": 915,
+        "cardId": 791,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244122,
+        "gachaId": 915,
+        "cardId": 792,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244123,
+        "gachaId": 915,
+        "cardId": 793,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244124,
+        "gachaId": 915,
+        "cardId": 794,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244125,
+        "gachaId": 915,
+        "cardId": 795,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244126,
+        "gachaId": 915,
+        "cardId": 799,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244127,
+        "gachaId": 915,
+        "cardId": 800,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244128,
+        "gachaId": 915,
+        "cardId": 828,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244129,
+        "gachaId": 915,
+        "cardId": 829,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244130,
+        "gachaId": 915,
+        "cardId": 830,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244131,
+        "gachaId": 915,
+        "cardId": 831,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244132,
+        "gachaId": 915,
+        "cardId": 832,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244133,
+        "gachaId": 915,
+        "cardId": 833,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244134,
+        "gachaId": 915,
+        "cardId": 834,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244135,
+        "gachaId": 915,
+        "cardId": 835,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244136,
+        "gachaId": 915,
+        "cardId": 836,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244137,
+        "gachaId": 915,
+        "cardId": 837,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244138,
+        "gachaId": 915,
+        "cardId": 845,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244139,
+        "gachaId": 915,
+        "cardId": 846,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244140,
+        "gachaId": 915,
+        "cardId": 852,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244141,
+        "gachaId": 915,
+        "cardId": 853,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244142,
+        "gachaId": 915,
+        "cardId": 854,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244143,
+        "gachaId": 915,
+        "cardId": 855,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244144,
+        "gachaId": 915,
+        "cardId": 856,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244145,
+        "gachaId": 915,
+        "cardId": 857,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244146,
+        "gachaId": 915,
+        "cardId": 858,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244147,
+        "gachaId": 915,
+        "cardId": 864,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244148,
+        "gachaId": 915,
+        "cardId": 865,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244149,
+        "gachaId": 915,
+        "cardId": 867,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244150,
+        "gachaId": 915,
+        "cardId": 868,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244151,
+        "gachaId": 915,
+        "cardId": 869,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244152,
+        "gachaId": 915,
+        "cardId": 870,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244153,
+        "gachaId": 915,
+        "cardId": 871,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244154,
+        "gachaId": 915,
+        "cardId": 873,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244155,
+        "gachaId": 915,
+        "cardId": 874,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244156,
+        "gachaId": 915,
+        "cardId": 875,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244157,
+        "gachaId": 915,
+        "cardId": 876,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244158,
+        "gachaId": 915,
+        "cardId": 877,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244159,
+        "gachaId": 915,
+        "cardId": 881,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244160,
+        "gachaId": 915,
+        "cardId": 882,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244161,
+        "gachaId": 915,
+        "cardId": 888,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244162,
+        "gachaId": 915,
+        "cardId": 890,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244163,
+        "gachaId": 915,
+        "cardId": 891,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244164,
+        "gachaId": 915,
+        "cardId": 892,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244165,
+        "gachaId": 915,
+        "cardId": 893,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244166,
+        "gachaId": 915,
+        "cardId": 894,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244167,
+        "gachaId": 915,
+        "cardId": 901,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244168,
+        "gachaId": 915,
+        "cardId": 902,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244169,
+        "gachaId": 915,
+        "cardId": 903,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244170,
+        "gachaId": 915,
+        "cardId": 904,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244171,
+        "gachaId": 915,
+        "cardId": 905,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244172,
+        "gachaId": 915,
+        "cardId": 906,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244173,
+        "gachaId": 915,
+        "cardId": 907,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244174,
+        "gachaId": 915,
+        "cardId": 909,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244175,
+        "gachaId": 915,
+        "cardId": 910,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244176,
+        "gachaId": 915,
+        "cardId": 911,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244177,
+        "gachaId": 915,
+        "cardId": 912,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244178,
+        "gachaId": 915,
+        "cardId": 913,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244179,
+        "gachaId": 915,
+        "cardId": 918,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244180,
+        "gachaId": 915,
+        "cardId": 919,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244181,
+        "gachaId": 915,
+        "cardId": 925,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244182,
+        "gachaId": 915,
+        "cardId": 927,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244183,
+        "gachaId": 915,
+        "cardId": 928,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244184,
+        "gachaId": 915,
+        "cardId": 929,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244185,
+        "gachaId": 915,
+        "cardId": 930,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244186,
+        "gachaId": 915,
+        "cardId": 931,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244187,
+        "gachaId": 915,
+        "cardId": 936,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244188,
+        "gachaId": 915,
+        "cardId": 937,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244189,
+        "gachaId": 915,
+        "cardId": 938,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244190,
+        "gachaId": 915,
+        "cardId": 939,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244191,
+        "gachaId": 915,
+        "cardId": 940,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244192,
+        "gachaId": 915,
+        "cardId": 941,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244193,
+        "gachaId": 915,
+        "cardId": 942,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244194,
+        "gachaId": 915,
+        "cardId": 943,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244195,
+        "gachaId": 915,
+        "cardId": 944,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244196,
+        "gachaId": 915,
+        "cardId": 945,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244197,
+        "gachaId": 915,
+        "cardId": 946,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244198,
+        "gachaId": 915,
+        "cardId": 947,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244199,
+        "gachaId": 915,
+        "cardId": 954,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244200,
+        "gachaId": 915,
+        "cardId": 955,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244201,
+        "gachaId": 915,
+        "cardId": 956,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244202,
+        "gachaId": 915,
+        "cardId": 957,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244203,
+        "gachaId": 915,
+        "cardId": 958,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244204,
+        "gachaId": 915,
+        "cardId": 959,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244205,
+        "gachaId": 915,
+        "cardId": 960,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244206,
+        "gachaId": 915,
+        "cardId": 965,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244207,
+        "gachaId": 915,
+        "cardId": 971,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244208,
+        "gachaId": 915,
+        "cardId": 972,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244209,
+        "gachaId": 915,
+        "cardId": 973,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244210,
+        "gachaId": 915,
+        "cardId": 974,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244211,
+        "gachaId": 915,
+        "cardId": 975,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244212,
+        "gachaId": 915,
+        "cardId": 976,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244213,
+        "gachaId": 915,
+        "cardId": 977,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244214,
+        "gachaId": 915,
+        "cardId": 979,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244215,
+        "gachaId": 915,
+        "cardId": 980,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244216,
+        "gachaId": 915,
+        "cardId": 981,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244217,
+        "gachaId": 915,
+        "cardId": 982,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244218,
+        "gachaId": 915,
+        "cardId": 983,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244219,
+        "gachaId": 915,
+        "cardId": 984,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244220,
+        "gachaId": 915,
+        "cardId": 990,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244221,
+        "gachaId": 915,
+        "cardId": 991,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244222,
+        "gachaId": 915,
+        "cardId": 993,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244223,
+        "gachaId": 915,
+        "cardId": 994,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244224,
+        "gachaId": 915,
+        "cardId": 995,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244225,
+        "gachaId": 915,
+        "cardId": 996,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244226,
+        "gachaId": 915,
+        "cardId": 997,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244227,
+        "gachaId": 915,
+        "cardId": 998,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244228,
+        "gachaId": 915,
+        "cardId": 999,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244229,
+        "gachaId": 915,
+        "cardId": 1000,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244230,
+        "gachaId": 915,
+        "cardId": 1001,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244231,
+        "gachaId": 915,
+        "cardId": 1002,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244232,
+        "gachaId": 915,
+        "cardId": 1009,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244233,
+        "gachaId": 915,
+        "cardId": 1011,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244234,
+        "gachaId": 915,
+        "cardId": 1012,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244235,
+        "gachaId": 915,
+        "cardId": 1013,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244236,
+        "gachaId": 915,
+        "cardId": 1014,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244237,
+        "gachaId": 915,
+        "cardId": 1015,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244238,
+        "gachaId": 915,
+        "cardId": 1016,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244239,
+        "gachaId": 915,
+        "cardId": 1017,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244240,
+        "gachaId": 915,
+        "cardId": 1018,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244241,
+        "gachaId": 915,
+        "cardId": 1019,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244242,
+        "gachaId": 915,
+        "cardId": 1020,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244243,
+        "gachaId": 915,
+        "cardId": 1025,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244244,
+        "gachaId": 915,
+        "cardId": 1026,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244245,
+        "gachaId": 915,
+        "cardId": 1028,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244246,
+        "gachaId": 915,
+        "cardId": 1029,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244247,
+        "gachaId": 915,
+        "cardId": 1030,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244248,
+        "gachaId": 915,
+        "cardId": 1031,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244249,
+        "gachaId": 915,
+        "cardId": 1032,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244250,
+        "gachaId": 915,
+        "cardId": 1034,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244251,
+        "gachaId": 915,
+        "cardId": 1035,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244252,
+        "gachaId": 915,
+        "cardId": 1036,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244253,
+        "gachaId": 915,
+        "cardId": 1037,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244254,
+        "gachaId": 915,
+        "cardId": 1038,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244255,
+        "gachaId": 915,
+        "cardId": 1042,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244256,
+        "gachaId": 915,
+        "cardId": 1043,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244257,
+        "gachaId": 915,
+        "cardId": 1045,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244258,
+        "gachaId": 915,
+        "cardId": 1046,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244259,
+        "gachaId": 915,
+        "cardId": 1047,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244260,
+        "gachaId": 915,
+        "cardId": 1048,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244261,
+        "gachaId": 915,
+        "cardId": 1049,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244262,
+        "gachaId": 915,
+        "cardId": 1050,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244263,
+        "gachaId": 915,
+        "cardId": 1051,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244264,
+        "gachaId": 915,
+        "cardId": 1052,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244265,
+        "gachaId": 915,
+        "cardId": 1053,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244266,
+        "gachaId": 915,
+        "cardId": 1054,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244267,
+        "gachaId": 915,
+        "cardId": 1062,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244268,
+        "gachaId": 915,
+        "cardId": 1063,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244269,
+        "gachaId": 915,
+        "cardId": 1065,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244270,
+        "gachaId": 915,
+        "cardId": 1066,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244271,
+        "gachaId": 915,
+        "cardId": 1067,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244272,
+        "gachaId": 915,
+        "cardId": 1068,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244273,
+        "gachaId": 915,
+        "cardId": 1069,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244274,
+        "gachaId": 915,
+        "cardId": 1097,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244275,
+        "gachaId": 915,
+        "cardId": 1098,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244276,
+        "gachaId": 915,
+        "cardId": 1099,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244277,
+        "gachaId": 915,
+        "cardId": 1100,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244278,
+        "gachaId": 915,
+        "cardId": 1101,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244279,
+        "gachaId": 915,
+        "cardId": 1107,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244280,
+        "gachaId": 915,
+        "cardId": 1108,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244281,
+        "gachaId": 915,
+        "cardId": 1110,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244282,
+        "gachaId": 915,
+        "cardId": 1111,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244283,
+        "gachaId": 915,
+        "cardId": 1112,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244284,
+        "gachaId": 915,
+        "cardId": 1113,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244285,
+        "gachaId": 915,
+        "cardId": 1114,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244286,
+        "gachaId": 915,
+        "cardId": 1122,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244287,
+        "gachaId": 915,
+        "cardId": 1123,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244288,
+        "gachaId": 915,
+        "cardId": 1124,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244289,
+        "gachaId": 915,
+        "cardId": 1125,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244290,
+        "gachaId": 915,
+        "cardId": 1126,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244291,
+        "gachaId": 915,
+        "cardId": 1130,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244292,
+        "gachaId": 915,
+        "cardId": 1131,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244293,
+        "gachaId": 915,
+        "cardId": 1133,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244294,
+        "gachaId": 915,
+        "cardId": 1134,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244295,
+        "gachaId": 915,
+        "cardId": 1135,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244296,
+        "gachaId": 915,
+        "cardId": 1136,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244297,
+        "gachaId": 915,
+        "cardId": 1137,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244298,
+        "gachaId": 915,
+        "cardId": 1139,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244299,
+        "gachaId": 915,
+        "cardId": 1140,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244300,
+        "gachaId": 915,
+        "cardId": 1141,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244301,
+        "gachaId": 915,
+        "cardId": 1142,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244302,
+        "gachaId": 915,
+        "cardId": 1143,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244303,
+        "gachaId": 915,
+        "cardId": 1149,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244304,
+        "gachaId": 915,
+        "cardId": 1150,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244305,
+        "gachaId": 915,
+        "cardId": 1156,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244306,
+        "gachaId": 915,
+        "cardId": 1157,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244307,
+        "gachaId": 915,
+        "cardId": 1158,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244308,
+        "gachaId": 915,
+        "cardId": 1159,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244309,
+        "gachaId": 915,
+        "cardId": 1160,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244310,
+        "gachaId": 915,
+        "cardId": 1165,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244311,
+        "gachaId": 915,
+        "cardId": 1166,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244312,
+        "gachaId": 915,
+        "cardId": 1174,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244313,
+        "gachaId": 915,
+        "cardId": 1175,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244314,
+        "gachaId": 915,
+        "cardId": 1176,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244315,
+        "gachaId": 915,
+        "cardId": 1177,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244316,
+        "gachaId": 915,
+        "cardId": 1178,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244317,
+        "gachaId": 915,
+        "cardId": 1183,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244318,
+        "gachaId": 915,
+        "cardId": 1184,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244319,
+        "gachaId": 915,
+        "cardId": 1199,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244320,
+        "gachaId": 915,
+        "cardId": 1200,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244321,
+        "gachaId": 915,
+        "cardId": 1201,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244322,
+        "gachaId": 915,
+        "cardId": 1202,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244323,
+        "gachaId": 915,
+        "cardId": 1203,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244324,
+        "gachaId": 915,
+        "cardId": 1204,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244325,
+        "gachaId": 915,
+        "cardId": 1205,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244326,
+        "gachaId": 915,
+        "cardId": 1207,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244327,
+        "gachaId": 915,
+        "cardId": 1208,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244328,
+        "gachaId": 915,
+        "cardId": 1209,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244329,
+        "gachaId": 915,
+        "cardId": 1210,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244330,
+        "gachaId": 915,
+        "cardId": 1211,
+        "weight": 1,
+        "isWish": false
+      },
+      {
+        "id": 244331,
+        "gachaId": 915,
+        "cardId": 1223,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244332,
+        "gachaId": 915,
+        "cardId": 1224,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244333,
+        "gachaId": 915,
+        "cardId": 1225,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244334,
+        "gachaId": 915,
+        "cardId": 1235,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244335,
+        "gachaId": 915,
+        "cardId": 1236,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244336,
+        "gachaId": 915,
+        "cardId": 1237,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244337,
+        "gachaId": 915,
+        "cardId": 1238,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244338,
+        "gachaId": 915,
+        "cardId": 1239,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244339,
+        "gachaId": 915,
+        "cardId": 1240,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244340,
+        "gachaId": 915,
+        "cardId": 1261,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244341,
+        "gachaId": 915,
+        "cardId": 1262,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244342,
+        "gachaId": 915,
+        "cardId": 1263,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244343,
+        "gachaId": 915,
+        "cardId": 1266,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244344,
+        "gachaId": 915,
+        "cardId": 1267,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244345,
+        "gachaId": 915,
+        "cardId": 1268,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244346,
+        "gachaId": 915,
+        "cardId": 1279,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244347,
+        "gachaId": 915,
+        "cardId": 1280,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244348,
+        "gachaId": 915,
+        "cardId": 1281,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244349,
+        "gachaId": 915,
+        "cardId": 1284,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244350,
+        "gachaId": 915,
+        "cardId": 1285,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244351,
+        "gachaId": 915,
+        "cardId": 1286,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244352,
+        "gachaId": 915,
+        "cardId": 1295,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244353,
+        "gachaId": 915,
+        "cardId": 1296,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244354,
+        "gachaId": 915,
+        "cardId": 1297,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244355,
+        "gachaId": 915,
+        "cardId": 1300,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244356,
+        "gachaId": 915,
+        "cardId": 1301,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244357,
+        "gachaId": 915,
+        "cardId": 1302,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244358,
+        "gachaId": 915,
+        "cardId": 1315,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244359,
+        "gachaId": 915,
+        "cardId": 1316,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244360,
+        "gachaId": 915,
+        "cardId": 1317,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244361,
+        "gachaId": 915,
+        "cardId": 1320,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244362,
+        "gachaId": 915,
+        "cardId": 1321,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244363,
+        "gachaId": 915,
+        "cardId": 1322,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244364,
+        "gachaId": 915,
+        "cardId": 1333,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244365,
+        "gachaId": 915,
+        "cardId": 1334,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244366,
+        "gachaId": 915,
+        "cardId": 1335,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244367,
+        "gachaId": 915,
+        "cardId": 1339,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244368,
+        "gachaId": 915,
+        "cardId": 1340,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244369,
+        "gachaId": 915,
+        "cardId": 1341,
+        "weight": 4580,
+        "isWish": false
+      },
+      {
+        "id": 244370,
+        "gachaId": 915,
+        "cardId": 1345,
+        "weight": 400000,
+        "isWish": false
+      },
+      {
+        "id": 244371,
+        "gachaId": 915,
+        "cardId": 1346,
+        "weight": 400000,
+        "isWish": false
+      },
+      {
+        "id": 244372,
+        "gachaId": 915,
+        "cardId": 1347,
+        "weight": 400000,
+        "isWish": false
+      }
+    ],
+    "gachaBehaviors": [
+      {
+        "id": 3709,
+        "gachaId": 915,
+        "gachaBehaviorType": "once_a_day",
+        "spinCount": 1,
+        "executeLimit": 1,
+        "groupId": 1,
+        "priority": 1,
+        "resourceCategory": "free_resource",
+        "gachaSpinnableType": "colorful_pass"
+      },
+      {
+        "id": 3710,
+        "gachaId": 915,
+        "gachaBehaviorType": "once_a_day",
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1,
+        "executeLimit": 1,
+        "groupId": 1,
+        "priority": 2,
+        "resourceCategory": "consume_resource",
+        "gachaSpinnableType": "any"
+      },
+      {
+        "id": 3711,
+        "gachaId": 915,
+        "gachaBehaviorType": "over_rarity_3_once",
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 1500,
+        "spinCount": 10,
+        "executeLimit": 1,
+        "groupId": 2,
+        "priority": 1,
+        "resourceCategory": "consume_resource",
+        "gachaSpinnableType": "any"
+      },
+      {
+        "id": 3712,
+        "gachaId": 915,
+        "gachaBehaviorType": "normal",
+        "costResourceType": "gacha_ticket",
+        "costResourceId": 1,
+        "costResourceQuantity": 1,
+        "spinCount": 1,
+        "groupId": 3,
+        "priority": 1,
+        "resourceCategory": "consume_resource",
+        "gachaSpinnableType": "any"
+      },
+      {
+        "id": 3713,
+        "gachaId": 915,
+        "gachaBehaviorType": "normal",
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "spinCount": 1,
+        "groupId": 3,
+        "priority": 2,
+        "resourceCategory": "consume_resource",
+        "gachaSpinnableType": "any"
+      },
+      {
+        "id": 3714,
+        "gachaId": 915,
+        "gachaBehaviorType": "over_rarity_3_once",
+        "costResourceType": "gacha_ticket",
+        "costResourceId": 1,
+        "costResourceQuantity": 10,
+        "spinCount": 10,
+        "groupId": 4,
+        "priority": 1,
+        "resourceCategory": "consume_resource",
+        "gachaSpinnableType": "any"
+      },
+      {
+        "id": 3715,
+        "gachaId": 915,
+        "gachaBehaviorType": "over_rarity_3_once",
+        "costResourceType": "jewel",
+        "costResourceQuantity": 3000,
+        "spinCount": 10,
+        "groupId": 4,
+        "priority": 2,
+        "resourceCategory": "consume_resource",
+        "gachaSpinnableType": "any"
+      }
+    ],
+    "gachaPickups": [
+      {
+        "gachaId": 915,
+        "cardId": 1345
+      },
+      {
+        "gachaId": 915,
+        "cardId": 1346
+      },
+      {
+        "gachaId": 915,
+        "cardId": 1347
+      }
+    ],
+    "gachaInformation": {
+      "gachaId": 915,
+      "summary": "「Lunatic doll in the box招募」登場！\n\n此招募中有3名期間限定的新成員登場，且與同稀有度成員相比，這3名新成員有更高的出現機率。\n\n本招募必定會出現★2以上成員。\n選擇「10連招募」則必定會出現一名★3以上成員。\n\n此外，一人限定可使用付費水晶×1500的優惠方式進行1次「10連招募」。\n\n【新成員】\n・期間限定\n★4[在惡夢世界響起的歌] 東雲繪名\n★4[昏暗的庭園與好奇心] 小豆澤心羽\n★4[指尖所向之路] 鏡音連\n\n首次獲得部分★4成員時，會附帶「演出服裝」或「髮型」。\n此外，獲得「演出服裝」後，即可以透過「服飾店」為其他也可穿戴同款服裝的角色製作服裝。\n其他可穿著該服裝角色的「演出服裝」可能會有部分設計不同，或是飾品增減。\n將附帶髮型的成員專精等級提升至2，便會解鎖「髮型」。\n「髮型」僅適用於該角色，無法給其他角色使用。\n請至[成員]→[演出服裝]畫面進行確認。\n\n■關於招募貼紙\n每藉由「Lunatic doll in the box招募」招募1人時，可以獲得1張「Lunatic doll in the box招募貼紙」。\n可使用300張「Lunatic doll in the box招募貼紙」，交換「Lunatic doll in the box招募」的招募貼紙交換所內的成員。\n可以使用10張「Lunatic doll in the box招募貼紙」，交換「Lunatic doll in the box招募」的招募貼紙交換所內的「限定招募貼紙交換券」。\n可使用1張「Lunatic doll in the box招募貼紙」交換「Lunatic doll in the box招募」的招募貼紙交換所內的5個「心願碎片」。\n此外，在交換「Lunatic doll in the box招募」的招募貼紙交換所內的成員時，每交換1名成員，最多僅能使用10張「限定招募貼紙交換券」。\n※「七彩通行證～PRECIOUS～」的特典「1日1次免費招募」不會獲得「Lunatic doll in the box招募貼紙」。",
+      "description": "・「1日1次付費招募」以及「單次限定招募」僅能使用付費水晶。\n・本招募的對象為七彩通行證的特典「『1日1次付費招募』可招募2次」，以及「七彩通行證～PRECIOUS～」的特典「1日1次免費招募」。\n・「1日1次付費招募」以及「1日1次免費招募」會在每天04:00重置。\n・「1日1次付費招募」會在進行「1日1次免費招募」後出現。\n・若已在其他招募使用「1日1次免費招募」，直到下次重置之前，將無法在本招募使用「1日1次免費招募」。\n・使用「1日1次免費招募」進行的招募不會獲得招募票券。\n・招募附贈點數不適用於本招募。\n・可以消耗免費水晶的招募也可以使用招募票券。\n・招募票券將代替免費水晶優先消耗。\n・優先消耗免費水晶。\n・出現的成員均為特訓前的狀態。\n・招募時可能會出現相同成員。\n・重複獲得的成員將自動送至休息室。\n・每1次招募都是依據成員出現機率獨立抽取。例如成員的出現機率為1%，並不代表抽100次該成員就一定會出現1次。\n・使用[10連招募]時，若沒有招募到任何一名★3以上的成員，則最後一次招募會改從必中出現機率表中重新抽取。\n・可以從出現機率分頁中確認成員的出現機率。\n・可以從招募頁面的成員詳情中確認新成員的數值與技能。\n・請從出現機率分頁中，確認附帶演出服裝的成員。\n・請從出現機率分頁中，確認附帶3DMV特殊片段的成員。\n・在進行招募後強制關閉遊戲，或因中斷網路連線而未正常顯示招募結果畫面，仍會正常取得成員。請至成員清單或休息室確認。\n・「Lunatic doll in the box招募貼紙」交換期限至2027\/4\/9 11:59為止。超過交換期限後，每1張招募貼紙會轉換為5個「心願碎片」。\n・本招募中登場的期間限定新成員，在本招募結束後將不會出現，但未來仍有可能再次登場。再次登場的時間目前未定。\n・本招募中再次登場的虛擬歌手團體活動限定成員，今後也會在Shuffle活動招募中登場，亦有可能在其他招募中登場。\n・活動時間若有變更，恕不另行通知。"
     }
   },
   {
