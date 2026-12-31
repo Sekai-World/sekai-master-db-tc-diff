@@ -20,16 +20,6 @@
     "endAt": 4102415999000
   },
   {
-    "homeBannerId": 1476,
-    "seq": 170,
-    "homeBannerType": "event",
-    "assetbundleName": "event_hope_2025",
-    "transitionDestinationType": "event",
-    "transitionDestinationId": 190,
-    "startAt": 1797836400000,
-    "endAt": 1798700399000
-  },
-  {
     "homeBannerId": 1484,
     "seq": 50,
     "homeBannerType": "general",
@@ -38,6 +28,16 @@
     "transitionDestinationId": 880,
     "startAt": 1798689600000,
     "endAt": 1799035199000
+  },
+  {
+    "homeBannerId": 1486,
+    "seq": 170,
+    "homeBannerType": "event",
+    "assetbundleName": "event_celebrate_2025",
+    "transitionDestinationType": "event",
+    "transitionDestinationId": 191,
+    "startAt": 1798700400000,
+    "endAt": 1799650800000
   },
   {
     "homeBannerId": 1487,
@@ -58,6 +58,26 @@
     "transitionDestinationId": 879,
     "startAt": 1798689600000,
     "endAt": 1799006399000
+  },
+  {
+    "homeBannerId": 1490,
+    "seq": 190,
+    "homeBannerType": "general",
+    "assetbundleName": "banner_virtuallive444",
+    "transitionDestinationType": "virtual_live",
+    "transitionDestinationId": 444,
+    "startAt": 1798700400000,
+    "endAt": 1798991999000
+  },
+  {
+    "homeBannerId": 1491,
+    "seq": 170,
+    "homeBannerType": "general",
+    "assetbundleName": "banner_sekai_jinja_2026",
+    "transitionDestinationType": "virtual_live",
+    "transitionDestinationId": 444,
+    "startAt": 1798700400000,
+    "endAt": 1799650799000
   },
   {
     "homeBannerId": 1492,
